@@ -127,6 +127,14 @@ phenotype/symptom", ever.** The NOT-FOR-PATCH file is confirmed information-only
 (incl. glaucoma) will never be merged or linked in the graph. Only the Radboud HP-as-disease patch
 remains in scope.
 
+**✅ Superseded and done 2026-12-03 (partners' decision):** the partners reviewed the candidates
+and sent back `synonym-patch/inputs/partner-patch.tsv`. Their rules: MERGE true synonyms; LINK each
+disease/phenotype pair as **Disease –CAUSES→ Phenotype** (never merge MONDO with HP); "consult HPO" for
+missing links; SKIP the rest. This replaces the PI's "no links" rule above. Applied and verified in
+Virtuoso (118 merges, 135 CAUSES links in `pmc_` graphs, source `partner-manual-curation`). The partner
+report is `synonym-patch/out/REPORT.html`. New ML dumps `DEC_*` were built from the patched store
+(see `CHANGES.md`). **Remaining step: Mark tells the partners the data is available.**
+
 Possible follow-ups (not started):
 - 344 of Radboud's 382 HP-as-disease terms have no MONDO match *in the SKG*. MONDO itself (xrefs,
   synonyms) could suggest MONDO terms not yet in the SKG, but those would become new disease nodes.

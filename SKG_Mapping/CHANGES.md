@@ -1096,3 +1096,33 @@ map, folder and file names differ).
 
 **Still unmapped in Radboud's Disease column:** 477 EFO IDs (~7k rows), 13 Orphanet codes (58 rows),
 OBI 333, OTAR 82, NCIT 1 rows.
+
+## Changes made — 2026-12-03 (new ML dumps: `DEC_*`)
+
+**Why:** the store changed (EFO + Orphanet recovery, partner synonym patch), so the ML dumps were rebuilt
+from Virtuoso. Earlier dumps (JUNE, SEPT, NOV) are kept untouched as provenance. `build_ml_set.rb` now
+takes `OUTPUT` and `CANONICAL_FILE` from the environment and refuses to overwrite an existing file;
+`generate_canonical_lookup.rb` takes `OUTPUT`. `Utilities/Queries/DEC_canonical_disease.tsv` is identical
+to `canonical_disease.tsv` (108 mappings).
+
+| File (`Utilities/Queries/`) | Rows |
+|---|---|
+| `DEC_all_pairs_both_orientations_split_evidence.csv.large` (`build_ml_set.rb`) | 1,189,080 (NOV 1,107,422) |
+| `DEC_all_pairs_both_orientations_merged_evidence.csv.large` (`merge_evidence.rb`) | 1,123,521 (NOV 1,042,001) |
+
+**Verified against NOV (split file):**
+- 11 columns on every row; no empty names; 0 self-loops; `ASSOCIATED_WITH` on every row; every relation
+  name matches `[A-Z_]+`, no duplicates within a cell; sources only Biovista / Demokritos / Radboud /
+  partner-manual-curation.
+- 0 rows mention any of the 118 merged-away synonym URIs (NOV: 118 distinct) or `uniprot:A0A0A0MSE3`.
+- Every NOV row is accounted for: 1,087,509 rows are in DEC with the same (entity1, entity2, evidence) and
+  the **same relation set**; the other 19,911 all involve a merged-away URI and are in DEC under the
+  canonical URI. Nothing was lost.
+- Changes are where expected: Disease↔Gene/Protein +~20k per orientation (EFO + Orphanet recovery);
+  Disease↔Drug +430 per orientation (EFO Drug-Disease); Disease↔Phenotype +135 per orientation (the
+  CAUSES links: 270 `partner-manual-curation` rows, all with CAUSES); Drug↔Gene/Protein −22 and
+  Drug↔Phenotype −8 per orientation (rows collapsed by merges). Distinct disease nodes 4,948 → 5,750.
+- Relation order inside `rels` is now alphabetical on every row (NOV: mostly). Virtuoso's `GROUP_CONCAT`
+  order is not guaranteed; the sets are identical, so this is cosmetic.
+
+**Merged file:** 11 columns on every row, no duplicate canonical pairs, `ASSOCIATED_WITH` on every row.
