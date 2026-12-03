@@ -148,7 +148,8 @@ Possible follow-ups (not started):
   (19,407 Disease-Gene + 458 Drug-Disease) loaded additively by Mark and verified (Radboud 48,471 →
   68,336 graphs; +745 disease nodes). Code is in a dated section of `radboud/map_diseases-mondo.ipynb`;
   outputs `radboud/maps/diseases-efo-mondo-xref.map`, `…-report.tsv` (477 unmapped IDs, ~7k rows, with
-  reasons) and `radboud/graph/2026-12-efo-recovery/`. Still open: Orphanet 1,308, OBI 333, OTAR 82, NCIT 1
+  reasons) and `radboud/graph/2026-12-efo-recovery/`. **✅ Orphanet done 2026-12-03:** 149 retired codes
+  recovered via MONDO `equivalentObsolete` (1,250 graphs, loaded and verified). Still open: Orphanet 58 rows (13 codes), OBI 333, OTAR 82, NCIT 1
   rows, and the 477 EFO IDs.
 
 ## 3. SYNONYM REL TYPES — strip `__INFER__` / `__SPEC__` suffixes

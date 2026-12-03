@@ -15,8 +15,11 @@ require 'sparql/client'
 require 'csv'
 
 ENDPOINT        = (ENV['SPARQL_ENDPOINT'] || 'http://localhost:8890/sparql').freeze
-OUTPUT          = 'JUNE_all_pairs_both_orientations_split_evidence.csv.large'.freeze
-CANONICAL_FILE  = 'canonical_disease.tsv'.freeze
+# OUTPUT / CANONICAL_FILE can be overridden so that a new dump never overwrites an earlier one
+# (earlier dumps are kept unchanged as provenance), e.g. OUTPUT=DEC_..._split_evidence.csv.large
+OUTPUT          = (ENV['OUTPUT'] || 'JUNE_all_pairs_both_orientations_split_evidence.csv.large').freeze
+CANONICAL_FILE  = (ENV['CANONICAL_FILE'] || 'canonical_disease.tsv').freeze
+abort "#{OUTPUT} already exists; refusing to overwrite an earlier dump (set OUTPUT=...)" if File.exist?(OUTPUT)
 
 BIOLINK = 'https://w3id.org/biolink/vocab/'.freeze
 TYPES   = %w[Gene Protein Disease Phenotype Drug].freeze

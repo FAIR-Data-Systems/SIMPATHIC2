@@ -35,7 +35,20 @@ must **not** be applied as a global URI merge: it applies only to Radboud's grap
 (`urn:simpathic:context:rad_*`). Applying a row means the HP node in those Radboud
 Phenotype-Gene / Drug-Phenotype graphs becomes the MONDO disease node.
 
-## Files
+## Update 2026-12-03: partner patch applied
+
+The partners reviewed the candidates and sent back `inputs/partner-patch.tsv` (MERGE / LINK / SKIP). Their
+decision replaced the plan above: **no HP→MONDO merges; instead a Disease -CAUSES-> Phenotype link** for each
+pair (including Radboud's HP-as-disease terms). `build_partner_patch.rb` turns their file into
+`out/2026-12_partner-patch_merges.sparql`, `out/2026-12_partner-manual-curation.nq` and `out/REPORT.md` (for
+the partners: what wasn't applied as written, and the links added by "consulting HPO"). All of it was
+applied and verified on 2026-12-03; see `../CHANGES.md`.
+
+**Operational rule:** re-run `out/2026-12_partner-patch_merges.sparql` after **any** additive load into
+Virtuoso. It is idempotent, and old partner maps can re-introduce a merged-away URI (this happened once,
+with a protein, after the Orphanet recovery).
+
+## Files (2026-11-18 candidates)
 
 - `HP_to_MONDO_candidates_2026-11-18.tsv`: **the patch candidates**. 38 rows, one per Radboud
   HP-as-disease term with a MONDO disease **already in the SKG** (28 HIGH, 10 MEDIUM). Only 38 of

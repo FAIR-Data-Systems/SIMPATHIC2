@@ -1037,3 +1037,62 @@ loading, no new context URI existed in Virtuoso.
 diseases); 0 graphs without `ASSOCIATED_WITH`; 0 metadata outside `all_metadata`. (A first count
 expected 5,701 because the shell's wrapped `grep` missed one node; recounted in Ruby: 913 recovered
 diseases, 745 new.)
+
+---
+
+## Changes made — 2026-12-03 (partner synonym patch applied)
+
+**Input:** the partners' reviewed patch file, `synonym-patch/inputs/partner-patch.tsv` (256 rows,
+"Review Result" = MERGE 118 / LINK 125 / SKIP 13), and their decisions: keep non-human data; never merge a
+disease with a phenotype; add **Disease -CAUSES-> Phenotype** instead (LINK); "consult HPO" for missing
+links; ignore SKIP. Mark's rulings on rows that couldn't be applied as written: MERGE wins where a pair
+is marked both MERGE and LINK (2); skip the 10 HP⇄HP LINK rows; don't apply 2 LINKs that would be false
+as CAUSES (hyper-beta-alaninemia→Hyperalaninemia; complement factor I deficiency→Hypofibrinogenemia);
+"consult HPO" = pairs in the SKG that MONDO cross-references or whose labels match exactly. Graph name
+"partner-manual-curation" (Mark).
+
+**Generator:** `synonym-patch/build_partner_patch.rb` (reads Virtuoso read-only) → `synonym-patch/out/`:
+`2026-12_partner-patch_merges.sparql`, `2026-12_partner-manual-curation.nq`, `REPORT.md` (the report for
+the partners: everything not applied as written, and the 24 added links).
+
+| Applied (by Mark in Conductor / loader; verified) | Count |
+|---|---|
+| MERGE: synonym → canonical in every partner graph (46,168 triples moved; synonym labels replaced by the canonical's; `original-id` kept) | 118 |
+| LINK graphs `urn:simpathic:context:pmc_<MONDO>_<HP>`, skg-source "partner-manual-curation", source-relation CAUSES + ASSOCIATED_WITH | 135 (111 partner + 24 added) |
+| Merge records `synonym dcterms:isReplacedBy canonical` + provenance, graph `urn:simpathic:partner-manual-curation` | 122 triples |
+
+Verified: 0 synonym triples left in partner graphs; partner-graph triples 6,917,924 → 6,919,544 (only the
+LINK additions); partner graphs 328,596 → 328,731; `all_metadata` 1,192,112 → 1,192,517; 0 self-loops;
+every canonical has one label; `urn:mondo:hierarchy` untouched (2,412 synonym triples there are MONDO's own).
+
+**Rule learned the same day: re-run `2026-12_partner-patch_merges.sparql` after ANY additive load.** It is
+idempotent. The Orphanet recovery (below) re-introduced the merged-away protein `uniprot:A0A0A0MSE3` (56
+triples in 8 graphs, because Radboud's `genes.map` maps AGTR1 to it); re-running the merge file fixed it
+(verified 0 synonym triples, triple count unchanged at 6,948,294).
+
+---
+
+## Changes made — 2026-12-03 (Radboud retired Orphanet codes recovered)
+
+**Why:** Mark asked why 1,308 Orphanet rows were dropped, given that the notebook has an Orphanet mapping
+section. That section (BioPortal ORDO, then the Monarch mappings API) mapped 4,011 codes. The 162 codes left
+in the graphed raw files are **retired in Orphanet**: 149 carry a MONDO `equivalentObsolete` xref (MONDO
+records which disease each retired code meant), and 13 have no MONDO xref. Same root cause as EFO:
+Radboud's Open Targets release used identifiers that have since been retired.
+
+**Rule:** MONDO `equivalentObsolete`/`equivalentTo` xref, non-obsolete MONDO term, unique; then the partners'
+MERGE decisions are applied to the disease. Code: new cells in the dated section of
+`radboud/map_diseases-mondo.ipynb`. The graph cell was derived mechanically from the EFO cell (only the
+map, folder and file names differ).
+
+| Output | Content |
+|---|---|
+| `radboud/maps/diseases-orphanet-mondo-xref.map` | 149 Orphanet codes → 143 MONDO terms |
+| `radboud/maps/diseases-orphanet-mondo-xref-report.tsv` | 13 codes / 58 rows with no MONDO xref |
+| `radboud/graph/2026-12-orphanet-recovery/` | 1,250 Disease-Gene graphs (no Drug-Disease rows; that file is empty) |
+
+**Loaded additively by Mark; verified:** Radboud graphs 68,336 → 69,586; partner graphs 328,731 → 329,981;
+`all_metadata` 1,192,517 → 1,195,017; disease nodes 5,756 (= 5,702 − 69 MONDO merged away + 123 new).
+
+**Still unmapped in Radboud's Disease column:** 477 EFO IDs (~7k rows), 13 Orphanet codes (58 rows),
+OBI 333, OTAR 82, NCIT 1 rows.

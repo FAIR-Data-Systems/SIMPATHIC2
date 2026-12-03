@@ -24,7 +24,7 @@ require 'json'
 require 'csv'
 
 ENDPOINT = ENV['SPARQL_ENDPOINT'] || 'http://localhost:8890/sparql'
-OUTPUT   = 'canonical_disease.tsv'
+OUTPUT   = ENV['OUTPUT'] || 'canonical_disease.tsv' # override to keep earlier lookups unchanged
 
 TARGET_DISEASES = %w[
   http://purl.obolibrary.org/obo/MONDO_0007182

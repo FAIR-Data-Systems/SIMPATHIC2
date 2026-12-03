@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SKG synonym patch report</title>
+<style>
+  :root { --bg:#ffffff; --fg:#1d2433; --muted:#5b6475; --line:#dde2ea; --head:#f3f5f9; --accent:#1f5fa8; --note:#fff7e0; --noteline:#e8c766; }
+  @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --bg:#15181e; --fg:#e4e7ec; --muted:#a3acbb; --line:#2c323d; --head:#1d2129; --accent:#7fb0ec; --note:#2b2615; --noteline:#7a6524; } }
+  :root[data-theme="dark"] { --bg:#15181e; --fg:#e4e7ec; --muted:#a3acbb; --line:#2c323d; --head:#1d2129; --accent:#7fb0ec; --note:#2b2615; --noteline:#7a6524; }
+  body { background:var(--bg); color:var(--fg); font:15px/1.55 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; margin:0; }
+  main { max-width:1000px; margin:0 auto; padding:32px 16px 64px; }
+  h1 { font-size:1.6rem; margin:0 0 4px; } h2 { font-size:1.25rem; margin:36px 0 8px; border-bottom:1px solid var(--line); padding-bottom:4px; }
+  h3 { font-size:1.05rem; margin:24px 0 6px; } p { margin:8px 0; } .meta { color:var(--muted); margin-bottom:20px; }
+  a { color:var(--accent); } code { font-family:ui-monospace, SFMono-Regular, Menlo, monospace; font-size:.9em; }
+  .tw { overflow-x:auto; margin:8px 0 16px; } table { border-collapse:collapse; width:100%; font-size:.92rem; }
+  th, td { border:1px solid var(--line); padding:6px 8px; text-align:left; vertical-align:top; } th { background:var(--head); }
+  .note { background:var(--note); border-left:4px solid var(--noteline); padding:10px 14px; margin:16px 0; }
+  ul { margin:6px 0; padding-left:22px; } li { margin:3px 0; }
+</style>
+</head>
+<body><main>
+<h1>SIMPATHIC SKG: partner synonym patch report</h1>
+<p class="meta">Patch applied to the SKG triple store and verified on 2026-12-03. Built from your reviewed patch file (256 rows: 118 MERGE, 125 LINK, 13 SKIP).</p>
+
+<h2>Summary</h2>
+<p>Your reviewed file was applied as agreed: MERGE rows merged, LINK rows added as <strong>Disease &ndash;CAUSES&rarr; Phenotype</strong>, SKIP rows ignored. A few rows could not be applied exactly as written; they are listed below so you can check our handling.</p>
+<ul>
+  <li><strong>MERGE (118):</strong> in every partner graph, the synonym URI was replaced by the canonical one; the synonym's label was replaced by the canonical's. The original source identifiers are kept. Each merge is recorded as <code>synonym dcterms:isReplacedBy canonical</code> in the named graph <code>urn:simpathic:partner-manual-curation</code>.</li>
+  <li><strong>LINK (135 = 111 from your file + 24 added):</strong> each link is a new edge graph <code>urn:simpathic:context:pmc_&lt;MONDO&gt;_&lt;HP&gt;</code> with source <code>partner-manual-curation</code> and relations <code>CAUSES</code> + <code>ASSOCIATED_WITH</code>. No disease and phenotype nodes were merged.</li>
+  <li><strong>"Consult HPO" (24 added links):</strong> disease/phenotype pairs already in the SKG where MONDO itself cross-references the HP term, or the labels match exactly, and your file did not already cover the HP term.</li>
+</ul>
+<div class="note"><strong>Please look at:</strong> the 10 LINK rows joining two HP terms (skipped, since &ldquo;Disease CAUSES Phenotype&rdquo; does not fit two phenotypes), the 2 LINK rows we did not apply because &ldquo;CAUSES&rdquo; would be false, and the 2 pairs marked both MERGE and LINK (merged). Tell us if you want any of these handled differently. &ldquo;Line&rdquo; numbers refer to your patch file, with the header as line 1.</div>
+<p>Also in this release (not part of the patch): about 21,000 Radboud edges that had been dropped are now included. Radboud&rsquo;s Open Targets data used <strong>retired EFO and Orphanet identifiers</strong>; these were mapped to current MONDO diseases using MONDO&rsquo;s own cross-references (<code>equivalentTo</code> for EFO, <code>equivalentObsolete</code> for retired Orphanet codes).</p>
+
+<div class="tw"><table><thead><tr><th>Applied</th><th>Count</th></tr></thead><tbody>
+<tr><td>MERGE (synonym replaced by canonical in all partner graphs)</td><td>118</td></tr>
+<tr><td>LINK Disease-CAUSES-&gt;Phenotype from the partner file</td><td>111</td></tr>
+<tr><td>LINK added from MONDO&#39;s HP cross-references / exact label matches (&quot;consult HPO&quot;)</td><td>24 (tier A 14, tier B 10)</td></tr>
+<tr><td><strong>LINK graphs written</strong> (<code>pmc_*</code>, skg-source &quot;partner-manual-curation&quot;)</td><td><strong>135</strong></td></tr>
+</tbody></table></div>
+<h2>Not applied, per the agreed rules</h2>
+<h3>LINK rows joining two HP terms (10): skipped</h3>
+<p>&quot;Disease CAUSES Phenotype&quot; does not fit two phenotypes; several are parent and child in HPO already.</p>
+<div class="tw"><table><thead><tr><th>Line</th><th>Term 1</th><th>Term 2</th><th>Names</th></tr></thead><tbody>
+<tr><td>183</td><td><a href="http://purl.obolibrary.org/obo/HP_0002059">HP_0002059</a></td><td><a href="http://purl.obolibrary.org/obo/HP_0002120">HP_0002120</a></td><td>Brain atrophy / Cerebral atrophy / Cerebral cortical atrophy</td></tr>
+<tr><td>184</td><td><a href="http://purl.obolibrary.org/obo/HP_0002059">HP_0002059</a></td><td><a href="http://purl.obolibrary.org/obo/HP_0012444">HP_0012444</a></td><td>Brain atrophy / Cerebral atrophy / Cerebral cortical atrophy</td></tr>
+<tr><td>188</td><td><a href="http://purl.obolibrary.org/obo/HP_0001268">HP_0001268</a></td><td><a href="http://purl.obolibrary.org/obo/HP_0100543">HP_0100543</a></td><td>Cognitive impairment / Mental deterioration</td></tr>
+<tr><td>190</td><td><a href="http://purl.obolibrary.org/obo/HP_0003510">HP_0003510</a></td><td><a href="http://purl.obolibrary.org/obo/HP_0004322">HP_0004322</a></td><td>Severe short stature / Short stature</td></tr>
+<tr><td>191</td><td><a href="http://purl.obolibrary.org/obo/HP_0000565">HP_0000565</a></td><td><a href="http://purl.obolibrary.org/obo/HP_0020045">HP_0020045</a></td><td>Esodeviation / Esotropia</td></tr>
+<tr><td>213</td><td><a href="http://purl.obolibrary.org/obo/HP_0001319">HP_0001319</a></td><td><a href="http://purl.obolibrary.org/obo/HP_0008947">HP_0008947</a></td><td>Floppy infant / Neonatal hypotonia</td></tr>
+<tr><td>214</td><td><a href="http://purl.obolibrary.org/obo/HP_0000752">HP_0000752</a></td><td><a href="http://purl.obolibrary.org/obo/HP_0002487">HP_0002487</a></td><td>Hyperactivity / Hyperkinetic movements</td></tr>
+<tr><td>216</td><td><a href="http://purl.obolibrary.org/obo/HP_0000505">HP_0000505</a></td><td><a href="http://purl.obolibrary.org/obo/HP_0000618">HP_0000618</a></td><td>Blindness / Visual impairment</td></tr>
+<tr><td>218</td><td><a href="http://purl.obolibrary.org/obo/HP_0000717">HP_0000717</a></td><td><a href="http://purl.obolibrary.org/obo/HP_0000729">HP_0000729</a></td><td>Autism / Autistic behavior</td></tr>
+<tr><td>221</td><td><a href="http://purl.obolibrary.org/obo/HP_0001374">HP_0001374</a></td><td><a href="http://purl.obolibrary.org/obo/HP_0001385">HP_0001385</a></td><td>Congenital hip dislocation / Hip dysplasia</td></tr>
+</tbody></table></div>
+<h3>LINK rows that would assert something false as CAUSES (2): not applied</h3>
+<div class="tw"><table><thead><tr><th>Line</th><th>Disease</th><th>Phenotype</th><th>Reason</th></tr></thead><tbody>
+<tr><td>155</td><td><a href="http://purl.obolibrary.org/obo/MONDO_0009378">MONDO_0009378</a></td><td><a href="http://purl.obolibrary.org/obo/HP_0003348">HP_0003348</a></td><td>hyper-beta-alaninemia vs Hyperalaninemia: beta-alanine and alanine are different metabolites, so &quot;CAUSES&quot; would be false</td></tr>
+<tr><td>163</td><td><a href="http://purl.obolibrary.org/obo/MONDO_0012594">MONDO_0012594</a></td><td><a href="http://purl.obolibrary.org/obo/HP_0011900">HP_0011900</a></td><td>complement factor I deficiency vs Hypofibrinogenemia: unrelated (complement factor I is not coagulation factor I, fibrinogen); the partners&#39; own review note says so</td></tr>
+</tbody></table></div>
+<h3>Pairs marked both MERGE and LINK (2): MERGE applied, LINK row dropped</h3>
+<div class="tw"><table><thead><tr><th>LINK line</th><th>Term 1</th><th>Term 2</th><th>Names</th></tr></thead><tbody>
+<tr><td>200</td><td><a href="http://purl.obolibrary.org/obo/MONDO_0005516">MONDO_0005516</a></td><td><a href="http://purl.obolibrary.org/obo/MONDO_0018230">MONDO_0018230</a></td><td>osteochondrodysplasia / Skeletal dysplasia</td></tr>
+<tr><td>211</td><td><a href="http://purl.obolibrary.org/obo/MONDO_0008243">MONDO_0008243</a></td><td><a href="http://purl.obolibrary.org/obo/MONDO_0017276">MONDO_0017276</a></td><td>Frontotemporal dementia / Pick disease</td></tr>
+</tbody></table></div>
+<h3>SKIP rows (13): ignored as instructed</h3>
+<div class="tw"><table><thead><tr><th>Line</th><th>Canonical</th><th>Synonym</th><th>Names</th></tr></thead><tbody>
+<tr><td>13</td><td><a href="http://purl.obolibrary.org/obo/MONDO_0001328">MONDO_0001328</a></td><td><a href="http://purl.obolibrary.org/obo/MONDO_0012203">MONDO_0012203</a></td><td>familial hyperthyroidism due to mutations in TSH receptor / generalized resistance to thyroid hormone / thyroid hormone resistance syndrome</td></tr>
+<tr><td>14</td><td><a href="http://purl.obolibrary.org/obo/MONDO_0010619">MONDO_0010619</a></td><td><a href="http://purl.obolibrary.org/obo/MONDO_0019642">MONDO_0019642</a></td><td>vitamin D-dependent rickets, type 2 / X-linked dominant hypophosphatemic rickets / X-linked hypophosphatemic rickets</td></tr>
+<tr><td>41</td><td><a href="http://purl.obolibrary.org/obo/MONDO_0005520">MONDO_0005520</a></td><td><a href="http://purl.obolibrary.org/obo/MONDO_0100471">MONDO_0100471</a></td><td>rickets / vitamin D deficiency</td></tr>
+<tr><td>46</td><td><a href="http://purl.obolibrary.org/obo/MONDO_0011208">MONDO_0011208</a></td><td><a href="http://purl.obolibrary.org/obo/MONDO_0017836">MONDO_0017836</a></td><td>erythrokeratoderma en cocardes / malignant atrophic papulosis</td></tr>
+<tr><td>50</td><td><a href="http://purl.obolibrary.org/obo/MONDO_0019187">MONDO_0019187</a></td><td><a href="http://purl.obolibrary.org/obo/MONDO_0019628">MONDO_0019628</a></td><td>Axenfeld-Rieger syndrome / Rieger anomaly</td></tr>
+<tr><td>51</td><td><a href="http://purl.obolibrary.org/obo/MONDO_0010002">MONDO_0010002</a></td><td><a href="http://purl.obolibrary.org/obo/MONDO_0017851">MONDO_0017851</a></td><td>erythrokeratodermia variabilis / Rothmund-Thomson syndrome</td></tr>
+<tr><td>52</td><td><a href="http://purl.obolibrary.org/obo/MONDO_0009529">MONDO_0009529</a></td><td><a href="http://purl.obolibrary.org/obo/MONDO_0009606">MONDO_0009606</a></td><td>methemoglobinemia due to deficiency of methemoglobin reductase / pyruvate dehydrogenase E3 deficiency</td></tr>
+<tr><td>55</td><td><a href="http://purl.obolibrary.org/obo/MONDO_0007700">MONDO_0007700</a></td><td><a href="http://purl.obolibrary.org/obo/MONDO_0010162">MONDO_0010162</a></td><td>hawkinsinuria / tyrosinemia type III</td></tr>
+<tr><td>57</td><td><a href="http://purl.obolibrary.org/obo/MONDO_0018993">MONDO_0018993</a></td><td><a href="http://purl.obolibrary.org/obo/MONDO_0019941">MONDO_0019941</a></td><td>Charcot-Marie-Tooth disease type 2 / hereditary sensory and autonomic neuropathy type 2</td></tr>
+<tr><td>59</td><td><a href="http://purl.obolibrary.org/obo/MONDO_0016670">MONDO_0016670</a></td><td><a href="http://purl.obolibrary.org/obo/MONDO_0019537">MONDO_0019537</a></td><td>hemoglobin D disease / sickle cell-hemoglobin d disease syndrome</td></tr>
+<tr><td>63</td><td><a href="http://purl.obolibrary.org/obo/MONDO_0008428">MONDO_0008428</a></td><td><a href="http://purl.obolibrary.org/obo/MONDO_0018800">MONDO_0018800</a></td><td>Kallmann syndrome / septooptic dysplasia</td></tr>
+<tr><td>67</td><td><a href="http://purl.obolibrary.org/obo/MONDO_0010992">MONDO_0010992</a></td><td><a href="http://purl.obolibrary.org/obo/MONDO_0011049">MONDO_0011049</a></td><td>Ayme-Gripp syndrome / Fine-Lubinsky syndrome</td></tr>
+<tr><td>71</td><td><a href="http://purl.obolibrary.org/obo/MONDO_0015253">MONDO_0015253</a></td><td><a href="http://purl.obolibrary.org/obo/MONDO_0019403">MONDO_0019403</a></td><td>congenital dyserythropoietic anemia / Diamond-Blackfan anemia</td></tr>
+</tbody></table></div>
+<h2>Links added by &quot;consulting HPO&quot; (24)</h2>
+<p>Pairs where both nodes are in the SKG and MONDO itself cross-references the HP term (tier A), or the HP label equals the MONDO label or a MONDO exact synonym (tier B), and the partners&#39; file does not already cover the HP term.</p>
+<div class="tw"><table><thead><tr><th>Disease</th><th>Phenotype</th><th>Evidence</th></tr></thead><tbody>
+<tr><td><a href="http://purl.obolibrary.org/obo/MONDO_0000688">MONDO_0000688</a> inborn organic aciduria</td><td><a href="http://purl.obolibrary.org/obo/HP_0001992">HP_0001992</a> Organic aciduria</td><td>B: HP label = MONDO label or exact synonym</td></tr>
+<tr><td><a href="http://purl.obolibrary.org/obo/MONDO_0001566">MONDO_0001566</a> hypercalcemia disease</td><td><a href="http://purl.obolibrary.org/obo/HP_0003072">HP_0003072</a> Hypercalcemia</td><td>A: MONDO cross-references this HP term</td></tr>
+<tr><td><a href="http://purl.obolibrary.org/obo/MONDO_0001595">MONDO_0001595</a> choreatic disease</td><td><a href="http://purl.obolibrary.org/obo/HP_0002072">HP_0002072</a> Chorea</td><td>A: MONDO cross-references this HP term</td></tr>
+<tr><td><a href="http://purl.obolibrary.org/obo/MONDO_0002203">MONDO_0002203</a> constipation disorder</td><td><a href="http://purl.obolibrary.org/obo/HP_0002019">HP_0002019</a> Constipation</td><td>A: MONDO cross-references this HP term</td></tr>
+<tr><td><a href="http://purl.obolibrary.org/obo/MONDO_0002465">MONDO_0002465</a> bronchiolitis</td><td><a href="http://purl.obolibrary.org/obo/HP_0011950">HP_0011950</a> Unusual bronchiolitis</td><td>A: MONDO cross-references this HP term</td></tr>
+<tr><td><a href="http://purl.obolibrary.org/obo/MONDO_0002473">MONDO_0002473</a> cystic kidney disease</td><td><a href="http://purl.obolibrary.org/obo/HP_0000107">HP_0000107</a> Renal cyst</td><td>B: HP label = MONDO label or exact synonym</td></tr>
+<tr><td><a href="http://purl.obolibrary.org/obo/MONDO_0003689">MONDO_0003689</a> familial hemolytic anemia</td><td><a href="http://purl.obolibrary.org/obo/HP_0004804">HP_0004804</a> Congenital hemolytic anemia</td><td>B: HP label = MONDO label or exact synonym</td></tr>
+<tr><td><a href="http://purl.obolibrary.org/obo/MONDO_0004845">MONDO_0004845</a> aphthous stomatitis</td><td><a href="http://purl.obolibrary.org/obo/HP_0000155">HP_0000155</a> Oral ulcer</td><td>B: HP label = MONDO label or exact synonym</td></tr>
+<tr><td><a href="http://purl.obolibrary.org/obo/MONDO_0005030">MONDO_0005030</a> fetal growth restriction</td><td><a href="http://purl.obolibrary.org/obo/HP_0001511">HP_0001511</a> Intrauterine growth retardation</td><td>B: HP label = MONDO label or exact synonym</td></tr>
+<tr><td><a href="http://purl.obolibrary.org/obo/MONDO_0005098">MONDO_0005098</a> stroke disorder</td><td><a href="http://purl.obolibrary.org/obo/HP_0001297">HP_0001297</a> Stroke</td><td>A: MONDO cross-references this HP term</td></tr>
+<tr><td><a href="http://purl.obolibrary.org/obo/MONDO_0005260">MONDO_0005260</a> autism</td><td><a href="http://purl.obolibrary.org/obo/HP_0000717">HP_0000717</a> Autism</td><td>A: MONDO cross-references this HP term</td></tr>
+<tr><td><a href="http://purl.obolibrary.org/obo/MONDO_0005310">MONDO_0005310</a> atrial flutter</td><td><a href="http://purl.obolibrary.org/obo/HP_0004749">HP_0004749</a> Atrial flutter</td><td>A: MONDO cross-references this HP term</td></tr>
+<tr><td><a href="http://purl.obolibrary.org/obo/MONDO_0005345">MONDO_0005345</a> hypospadias</td><td><a href="http://purl.obolibrary.org/obo/HP_0000047">HP_0000047</a> Hypospadias</td><td>A: MONDO cross-references this HP term</td></tr>
+<tr><td><a href="http://purl.obolibrary.org/obo/MONDO_0005469">MONDO_0005469</a> orthostatic hypotension</td><td><a href="http://purl.obolibrary.org/obo/HP_0001278">HP_0001278</a> Orthostatic hypotension</td><td>A: MONDO cross-references this HP term</td></tr>
+<tr><td><a href="http://purl.obolibrary.org/obo/MONDO_0005804">MONDO_0005804</a> hyperprolactinemia</td><td><a href="http://purl.obolibrary.org/obo/HP_0000870">HP_0000870</a> Increased circulating prolactin concentration</td><td>A: MONDO cross-references this HP term</td></tr>
+<tr><td><a href="http://purl.obolibrary.org/obo/MONDO_0005937">MONDO_0005937</a> REM sleep behavior disorder</td><td><a href="http://purl.obolibrary.org/obo/HP_5200291">HP_5200291</a> REM sleep behavior disorder</td><td>B: HP label = MONDO label or exact synonym</td></tr>
+<tr><td><a href="http://purl.obolibrary.org/obo/MONDO_0006791">MONDO_0006791</a> hyperemesis gravidarum</td><td><a href="http://purl.obolibrary.org/obo/HP_0012188">HP_0012188</a> Hyperemesis gravidarum</td><td>A: MONDO cross-references this HP term</td></tr>
+<tr><td><a href="http://purl.obolibrary.org/obo/MONDO_0007743">MONDO_0007743</a> attention deficit-hyperactivity disorder</td><td><a href="http://purl.obolibrary.org/obo/HP_0007018">HP_0007018</a> Attention deficit hyperactivity disorder</td><td>B: HP label = MONDO label or exact synonym</td></tr>
+<tr><td><a href="http://purl.obolibrary.org/obo/MONDO_0009047">MONDO_0009047</a> cryptorchidism</td><td><a href="http://purl.obolibrary.org/obo/HP_0000028">HP_0000028</a> Cryptorchidism</td><td>A: MONDO cross-references this HP term</td></tr>
+<tr><td><a href="http://purl.obolibrary.org/obo/MONDO_0011122">MONDO_0011122</a> obesity disorder</td><td><a href="http://purl.obolibrary.org/obo/HP_0001513">HP_0001513</a> Obesity</td><td>A: MONDO cross-references this HP term</td></tr>
+<tr><td><a href="http://purl.obolibrary.org/obo/MONDO_0016576">MONDO_0016576</a> split hand-foot malformation</td><td><a href="http://purl.obolibrary.org/obo/HP_0100257">HP_0100257</a> Ectrodactyly</td><td>B: HP label = MONDO label or exact synonym</td></tr>
+<tr><td><a href="http://purl.obolibrary.org/obo/MONDO_0019542">MONDO_0019542</a> acute liver failure</td><td><a href="http://purl.obolibrary.org/obo/HP_0004448">HP_0004448</a> Fulminant hepatic failure</td><td>B: HP label = MONDO label or exact synonym</td></tr>
+<tr><td><a href="http://purl.obolibrary.org/obo/MONDO_0020678">MONDO_0020678</a> sensorineural hearing loss disorder</td><td><a href="http://purl.obolibrary.org/obo/HP_0000407">HP_0000407</a> Sensorineural hearing impairment</td><td>A: MONDO cross-references this HP term</td></tr>
+<tr><td><a href="http://purl.obolibrary.org/obo/MONDO_0700081">MONDO_0700081</a> newborn respiratory distress syndrome</td><td><a href="http://purl.obolibrary.org/obo/HP_0002643">HP_0002643</a> Neonatal respiratory distress</td><td>B: HP label = MONDO label or exact synonym</td></tr>
+</tbody></table></div>
+<h3>Candidates not added (2)</h3>
+<div class="tw"><table><thead><tr><th>Disease</th><th>Phenotype</th><th>Why not</th></tr></thead><tbody>
+<tr><td><a href="http://purl.obolibrary.org/obo/MONDO_0005712">MONDO_0005712</a> congenital nystagmus</td><td><a href="http://purl.obolibrary.org/obo/HP_0000639">HP_0000639</a> Nystagmus</td><td>A: MONDO cross-references this HP term; HP term already linked by the partners to <a href="http://purl.obolibrary.org/obo/MONDO_0004843">MONDO_0004843</a></td></tr>
+<tr><td><a href="http://purl.obolibrary.org/obo/MONDO_0009378">MONDO_0009378</a> hyper-beta-alaninemia</td><td><a href="http://purl.obolibrary.org/obo/HP_0003348">HP_0003348</a> Hyperalaninemia</td><td>B: HP label = MONDO label or exact synonym; excluded (this pair was rejected as a false CAUSES)</td></tr>
+</tbody></table></div>
+</main></body>
+</html>
