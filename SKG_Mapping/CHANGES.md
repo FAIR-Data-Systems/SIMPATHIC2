@@ -1003,3 +1003,37 @@ re-joined. JUNE has 0 such rows; Virtuoso was never affected (the awk only touch
   0 stray, 0 messy, 0 missing base.
 - **The awk script** is fixed (`/ [|] /`) with a comment, and tested on sample rows; the
   buggy version remains in git history.
+
+---
+
+## Changes made — 2026-12-03 (Radboud EFO-coded diseases recovered)
+
+**Why:** the Radboud disease audit (2026-11-18) found that 26,990 raw rows with EFO disease IDs had
+been dropped, because the original mapping found MONDO for only 192 EFO IDs (exact-label search).
+Radboud's data comes from the Open Targets Platform, which uses EFO as its disease vocabulary.
+Mark asked for the EFO terms to be processed, with the code recorded in the Radboud disease notebook.
+
+**Rule:** EFO → MONDO only where MONDO itself cross-references the EFO ID with `MONDO:equivalentTo`, the
+MONDO term is not obsolete, and the mapping is unique. MONDO release 2025-12-02 (`<urn:mondo:hierarchy>`).
+No label matching. This is release-independent, because EFO IDs are persistent. Spot check against
+EFO via OLS: the sampled EFO terms are obsolete in EFO, and EFO's own "replaced by" equals our MONDO
+term in all 20 checked (20 more were OLS server errors).
+
+**Code:** new dated section at the end of `radboud/map_diseases-mondo.ipynb` (one markdown cell, two
+code cells; inserted without changing the rest of the notebook). The code that ran was extracted from
+those cells.
+
+| Output | Content |
+|---|---|
+| `radboud/maps/diseases-efo-mondo-xref.map` | 914 EFO IDs → 914 MONDO terms (same columns as `diseases.map`) |
+| `radboud/maps/diseases-efo-mondo-xref-report.tsv` | 477 unmapped EFO IDs (~7k rows): 466 no MONDO xref, 11 xref not `equivalentTo` |
+| `radboud/graph/2026-12-efo-recovery/*.nq.large` | 19,407 Disease-Gene + 458 Drug-Disease graphs, statements copied verbatim from the two Radboud graphing notebooks; 35 + 24 rows skipped for unmapped gene/drug, as the notebooks would |
+
+**Provenance:** `maps/diseases.map` and the September `graph/*.nq.large` files are unchanged. Before
+loading, no new context URI existed in Virtuoso.
+
+**Loaded additively by Mark; verified 2026-12-03:** Radboud graphs 48,471 → 68,336; all partner graphs
+308,731 → 328,596; `all_metadata` 1,151,924 → 1,192,112; disease nodes 4,957 → 5,702 (+745 new MONDO
+diseases); 0 graphs without `ASSOCIATED_WITH`; 0 metadata outside `all_metadata`. (A first count
+expected 5,701 because the shell's wrapped `grep` missed one node; recounted in Ruby: 913 recovered
+diseases, 745 new.)

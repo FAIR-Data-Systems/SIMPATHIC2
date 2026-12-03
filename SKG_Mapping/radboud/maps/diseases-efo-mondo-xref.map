@@ -1,0 +1,915 @@
+source,mondo,prefname
+EFO_0000174,http://purl.obolibrary.org/obo/MONDO_0012817,Ewing sarcoma
+EFO_0000196,http://purl.obolibrary.org/obo/MONDO_0004956,metastatic prostate carcinoma
+EFO_0000211,http://purl.obolibrary.org/obo/MONDO_0004964,"peripheral T-cell lymphoma, not otherwise specified"
+EFO_0000223,http://purl.obolibrary.org/obo/MONDO_0018871,acute myelomonocytic leukemia M4
+EFO_0000224,http://purl.obolibrary.org/obo/MONDO_0012883,acute promyelocytic leukemia
+EFO_0000225,http://purl.obolibrary.org/obo/MONDO_0004969,acute quadriplegic myopathy
+EFO_0000233,http://purl.obolibrary.org/obo/MONDO_0004973,adenosquamous lung carcinoma
+EFO_0000248,http://purl.obolibrary.org/obo/MONDO_0009994,alveolar rhabdomyosarcoma
+EFO_0000255,http://purl.obolibrary.org/obo/MONDO_0004977,angioimmunoblastic T-cell lymphoma
+EFO_0000280,http://purl.obolibrary.org/obo/MONDO_0013662,Barrett esophagus
+EFO_0000284,http://purl.obolibrary.org/obo/MONDO_0010811,benign prostatic hyperplasia
+EFO_0000330,http://purl.obolibrary.org/obo/MONDO_0004996,childhood acute myeloid leukemia
+EFO_0000331,http://purl.obolibrary.org/obo/MONDO_0004997,chondroblastoma
+EFO_0000332,http://purl.obolibrary.org/obo/MONDO_0018447,chondromyxoid fibroma
+EFO_0000335,http://purl.obolibrary.org/obo/MONDO_0017885,chromophobe renal cell carcinoma
+EFO_0000350,http://purl.obolibrary.org/obo/MONDO_0005006,clear cell sarcoma of kidney
+EFO_0000394,http://purl.obolibrary.org/obo/MONDO_0005013,dedifferentiated chondrosarcoma
+EFO_0000404,http://purl.obolibrary.org/obo/MONDO_0005019,diffuse scleroderma
+EFO_0000432,http://purl.obolibrary.org/obo/MONDO_0005023,ductal breast carcinoma in situ
+EFO_0000495,http://purl.obolibrary.org/obo/MONDO_0005030,fetal growth restriction
+EFO_0000500,http://purl.obolibrary.org/obo/MONDO_0005033,ganglioneuroma
+EFO_0000502,http://purl.obolibrary.org/obo/MONDO_0005035,ganglioneuroblastoma
+EFO_0000504,http://purl.obolibrary.org/obo/MONDO_0005037,gastric intestinal type adenocarcinoma
+EFO_0000552,http://purl.obolibrary.org/obo/MONDO_0005050,invasive ductal and lobular carcinoma
+EFO_0000553,http://purl.obolibrary.org/obo/MONDO_0005051,invasive lobular breast carcinoma
+EFO_0000555,http://purl.obolibrary.org/obo/MONDO_0005052,irritable bowel syndrome
+EFO_0000557,http://purl.obolibrary.org/obo/MONDO_0008054,juvenile dermatomyositis
+EFO_0000595,http://purl.obolibrary.org/obo/MONDO_0005067,monophasic synovial sarcoma
+EFO_0000613,http://purl.obolibrary.org/obo/MONDO_0013280,myxoid liposarcoma
+EFO_0000650,http://purl.obolibrary.org/obo/MONDO_0005077,pertussis
+EFO_0000660,http://purl.obolibrary.org/obo/MONDO_0008487,polycystic ovary syndrome
+EFO_0000666,http://purl.obolibrary.org/obo/MONDO_0005080,portal hypertension
+EFO_0000678,http://purl.obolibrary.org/obo/MONDO_0005085,pterygium
+EFO_0000694,http://purl.obolibrary.org/obo/MONDO_0005091,severe acute respiratory syndrome
+EFO_0000699,http://purl.obolibrary.org/obo/MONDO_0010030,Sjogren syndrome
+EFO_0000713,http://purl.obolibrary.org/obo/MONDO_0005099,subarachnoid hemorrhage
+EFO_0000730,http://purl.obolibrary.org/obo/MONDO_0005102,undifferentiated (embryonal) sarcoma
+EFO_0000736,http://purl.obolibrary.org/obo/MONDO_0005103,well-differentiated liposarcoma
+EFO_0000762,http://purl.obolibrary.org/obo/MONDO_0018902,hepatocellular adenoma
+EFO_0000765,http://purl.obolibrary.org/obo/MONDO_0012268,AIDS
+EFO_0000775,http://purl.obolibrary.org/obo/MONDO_0005116,Whipple disease
+EFO_0000778,http://purl.obolibrary.org/obo/MONDO_0005119,anthrax infection
+EFO_0001057,http://purl.obolibrary.org/obo/MONDO_0005127,lepromatous leprosy
+EFO_0001060,http://purl.obolibrary.org/obo/MONDO_0005130,celiac disease
+EFO_0001064,http://purl.obolibrary.org/obo/MONDO_0008608,Down syndrome
+EFO_0001066,http://purl.obolibrary.org/obo/MONDO_0005134,experimental autoimmune encephalomyelitis
+EFO_0001074,http://purl.obolibrary.org/obo/MONDO_0005139,morbid obesity
+EFO_0001357,http://purl.obolibrary.org/obo/MONDO_0005145,sporadic amyotrophic lateral sclerosis
+EFO_0001358,http://purl.obolibrary.org/obo/MONDO_0005146,post-traumatic stress disorder
+EFO_0001675,http://purl.obolibrary.org/obo/MONDO_0005163,simian immunodeficiency virus infection
+EFO_0002429,http://purl.obolibrary.org/obo/MONDO_0009891,acquired polycythemia vera
+EFO_0002430,http://purl.obolibrary.org/obo/MONDO_0009692,primary myelofibrosis
+EFO_0002496,http://purl.obolibrary.org/obo/MONDO_0005173,actinic keratosis
+EFO_0002499,http://purl.obolibrary.org/obo/MONDO_0016684,anaplastic astrocytoma
+EFO_0002500,http://purl.obolibrary.org/obo/MONDO_0016703,anaplastic oligoastrocytoma
+EFO_0002501,http://purl.obolibrary.org/obo/MONDO_0016696,anaplastic oligodendroglioma
+EFO_0002504,http://purl.obolibrary.org/obo/MONDO_0005177,serous cystadenoma
+EFO_0002608,http://purl.obolibrary.org/obo/MONDO_0020689,AIDS dementia complex
+EFO_0002610,http://purl.obolibrary.org/obo/MONDO_0005186,cocaine dependence
+EFO_0002615,http://purl.obolibrary.org/obo/MONDO_0005189,internal carotid artery stenosis
+EFO_0002617,http://purl.obolibrary.org/obo/MONDO_0005191,metastatic melanoma
+EFO_0002622,http://purl.obolibrary.org/obo/MONDO_0005194,Rotavirus infection
+EFO_0002623,http://purl.obolibrary.org/obo/MONDO_0005195,septic peritonitis
+EFO_0002628,http://purl.obolibrary.org/obo/MONDO_0018920,peripartum cardiomyopathy
+EFO_0002687,http://purl.obolibrary.org/obo/MONDO_0005203,ischemia reperfusion injury
+EFO_0002689,http://purl.obolibrary.org/obo/MONDO_8000010,antiphospholipid syndrome
+EFO_0002894,http://purl.obolibrary.org/obo/MONDO_0005208,amelanotic skin melanoma
+EFO_0003016,http://purl.obolibrary.org/obo/MONDO_0005220,collecting duct carcinoma
+EFO_0003017,http://purl.obolibrary.org/obo/MONDO_0005221,renal pelvis urothelial carcinoma
+EFO_0003027,http://purl.obolibrary.org/obo/MONDO_0005224,acute myeloblastic leukemia without maturation
+EFO_0003029,http://purl.obolibrary.org/obo/MONDO_0019458,acute basophilic leukemia
+EFO_0003073,http://purl.obolibrary.org/obo/MONDO_0005235,smoldering plasma cell myeloma
+EFO_0003075,http://purl.obolibrary.org/obo/MONDO_0005236,xanthoma
+EFO_0003083,http://purl.obolibrary.org/obo/MONDO_0020562,pleomorphic liposarcoma
+EFO_0003084,http://purl.obolibrary.org/obo/MONDO_0005238,round cell liposarcoma
+EFO_0003085,http://purl.obolibrary.org/obo/MONDO_0020563,dedifferentiated liposarcoma
+EFO_0003094,http://purl.obolibrary.org/obo/MONDO_0016733,ganglioglioma
+EFO_0003096,http://purl.obolibrary.org/obo/MONDO_0008243,Pick disease
+EFO_0003149,http://purl.obolibrary.org/obo/MONDO_0005257,advanced heart failure
+EFO_0003758,http://purl.obolibrary.org/obo/MONDO_0005260,autism
+EFO_0003760,http://purl.obolibrary.org/obo/MONDO_0005262,central nervous system cyst
+EFO_0003764,http://purl.obolibrary.org/obo/MONDO_0005264,transient ischemic attack
+EFO_0003768,http://purl.obolibrary.org/obo/MONDO_0008575,nicotine dependence
+EFO_0003779,http://purl.obolibrary.org/obo/MONDO_0007699,Hashimoto thyroiditis
+EFO_0003780,http://purl.obolibrary.org/obo/MONDO_0007191,Behcet disease
+EFO_0003802,http://purl.obolibrary.org/obo/MONDO_0005272,myelodysplastic syndrome with single lineage dysplasia
+EFO_0003811,http://purl.obolibrary.org/obo/MONDO_0019454,myelodysplastic syndrome with excess blasts
+EFO_0003812,http://purl.obolibrary.org/obo/MONDO_0019157,myelodysplastic syndrome with ring sideroblasts
+EFO_0003830,http://purl.obolibrary.org/obo/MONDO_0005280,prostatitis
+EFO_0003854,http://purl.obolibrary.org/obo/MONDO_0008159,postmenopausal osteoporosis
+EFO_0003855,http://purl.obolibrary.org/obo/MONDO_0005288,intestinal polyp
+EFO_0003874,http://purl.obolibrary.org/obo/MONDO_0005293,flatfoot
+EFO_0003876,http://purl.obolibrary.org/obo/MONDO_0005295,intermittent vascular claudication
+EFO_0003888,http://purl.obolibrary.org/obo/MONDO_0007743,attention deficit-hyperactivity disorder
+EFO_0003894,http://purl.obolibrary.org/obo/MONDO_0011438,acne
+EFO_0003898,http://purl.obolibrary.org/obo/MONDO_0005306,ankylosing spondylitis
+EFO_0003902,http://purl.obolibrary.org/obo/MONDO_0005309,spinal fracture
+EFO_0003911,http://purl.obolibrary.org/obo/MONDO_0005310,atrial flutter
+EFO_0003921,http://purl.obolibrary.org/obo/MONDO_0005312,pouchitis
+EFO_0003928,http://purl.obolibrary.org/obo/MONDO_0005313,necrotizing enterocolitis
+EFO_0003929,http://purl.obolibrary.org/obo/MONDO_0005314,relapsing-remitting multiple sclerosis
+EFO_0003932,http://purl.obolibrary.org/obo/MONDO_0005316,bacterial vaginosis
+EFO_0003943,http://purl.obolibrary.org/obo/MONDO_0005319,humerus fracture
+EFO_0003944,http://purl.obolibrary.org/obo/MONDO_0005320,tibia fracture
+EFO_0003956,http://purl.obolibrary.org/obo/MONDO_0005324,seasonal allergic rhinitis
+EFO_0003957,http://purl.obolibrary.org/obo/MONDO_0005325,radius fracture
+EFO_0003958,http://purl.obolibrary.org/obo/MONDO_0005326,sunburn
+EFO_0003964,http://purl.obolibrary.org/obo/MONDO_0005327,hip fracture
+EFO_0004127,http://purl.obolibrary.org/obo/MONDO_0005333,hyperthyroxinemia
+EFO_0004143,http://purl.obolibrary.org/obo/MONDO_0007275,carpal tunnel syndrome
+EFO_0004144,http://purl.obolibrary.org/obo/MONDO_0013571,acatalasia
+EFO_0004191,http://purl.obolibrary.org/obo/MONDO_0005339,androgenetic alopecia
+EFO_0004192,http://purl.obolibrary.org/obo/MONDO_0005340,alopecia areata
+EFO_0004194,http://purl.obolibrary.org/obo/MONDO_0005342,IgA glomerulonephritis
+EFO_0004208,http://purl.obolibrary.org/obo/MONDO_0008661,vitiligo
+EFO_0004209,http://purl.obolibrary.org/obo/MONDO_0005345,hypospadias
+EFO_0004212,http://purl.obolibrary.org/obo/MONDO_0005348,keloid
+EFO_0004213,http://purl.obolibrary.org/obo/MONDO_0005349,otosclerosis
+EFO_0004216,http://purl.obolibrary.org/obo/MONDO_0005352,conduct disorder
+EFO_0004220,http://purl.obolibrary.org/obo/MONDO_0005354,chronic hepatitis C virus infection
+EFO_0004224,http://purl.obolibrary.org/obo/MONDO_0005355,coronary restenosis
+EFO_0004227,http://purl.obolibrary.org/obo/MONDO_0005358,Dengue hemorrhagic fever
+EFO_0004228,http://purl.obolibrary.org/obo/MONDO_0005359,drug-induced liver injury
+EFO_0004235,http://purl.obolibrary.org/obo/MONDO_0008327,exfoliation syndrome
+EFO_0004239,http://purl.obolibrary.org/obo/MONDO_0005366,chronic hepatitis B virus infection
+EFO_0004240,http://purl.obolibrary.org/obo/MONDO_0005367,heroin dependence
+EFO_0004242,http://purl.obolibrary.org/obo/MONDO_0008114,obsessive-compulsive disorder
+EFO_0004246,http://purl.obolibrary.org/obo/MONDO_0012727,mucocutaneous lymph node syndrome
+EFO_0004249,http://purl.obolibrary.org/obo/MONDO_0005373,meningococcal infection
+EFO_0004252,http://purl.obolibrary.org/obo/MONDO_0005375,nasopharyngeal neoplasm
+EFO_0004253,http://purl.obolibrary.org/obo/MONDO_0008171,nephrolithiasis
+EFO_0004265,http://purl.obolibrary.org/obo/MONDO_0005386,peripheral arterial disease
+EFO_0004268,http://purl.obolibrary.org/obo/MONDO_0018646,sclerosing cholangitis
+EFO_0004270,http://purl.obolibrary.org/obo/MONDO_0005391,restless legs syndrome
+EFO_0004274,http://purl.obolibrary.org/obo/MONDO_0005393,gout
+EFO_0004276,http://purl.obolibrary.org/obo/MONDO_0018229,Stevens-Johnson syndrome
+EFO_0004284,http://purl.obolibrary.org/obo/MONDO_0005398,upper aerodigestive tract neoplasm
+EFO_0004286,http://purl.obolibrary.org/obo/MONDO_0005399,venous thromboembolism
+EFO_0004540,http://purl.obolibrary.org/obo/MONDO_0005404,myalgic encephalomeyelitis/chronic fatigue syndrome
+EFO_0004562,http://purl.obolibrary.org/obo/MONDO_0009047,cryptorchidism
+EFO_0004593,http://purl.obolibrary.org/obo/MONDO_0005406,gestational diabetes
+EFO_0004596,http://purl.obolibrary.org/obo/MONDO_0005408,diabetes mellitus type 2 associated cataract
+EFO_0004607,http://purl.obolibrary.org/obo/MONDO_0005412,duodenal ulcer
+EFO_0004609,http://purl.obolibrary.org/obo/MONDO_0005414,treatment-refractory schizophrenia
+EFO_0004610,http://purl.obolibrary.org/obo/MONDO_0015796,acute lung injury
+EFO_0004616,http://purl.obolibrary.org/obo/MONDO_0005416,"osteoarthritis, knee"
+EFO_0004683,http://purl.obolibrary.org/obo/MONDO_0005417,wet macular degeneration
+EFO_0004686,http://purl.obolibrary.org/obo/MONDO_0005418,non-compaction cardiomyopathy
+EFO_0004701,http://purl.obolibrary.org/obo/MONDO_0005419,methamphetamine dependence
+EFO_0004708,http://purl.obolibrary.org/obo/MONDO_0004665,nodular sclerosis classical Hodgkin lymphoma
+EFO_0004795,http://purl.obolibrary.org/obo/MONDO_0005434,skin sensitivity to sun
+EFO_0004799,http://purl.obolibrary.org/obo/MONDO_0012672,cholelithiasis
+EFO_0004826,http://purl.obolibrary.org/obo/MONDO_0005435,anti-neutrophil antibody associated vasculitis
+EFO_0004893,http://purl.obolibrary.org/obo/MONDO_0005437,testicular dysgenesis syndrome
+EFO_0004895,http://purl.obolibrary.org/obo/MONDO_0007661,Tourette syndrome
+EFO_0004906,http://purl.obolibrary.org/obo/MONDO_0005438,metastatic malignant neoplasm in the lymph nodes
+EFO_0005045,http://purl.obolibrary.org/obo/MONDO_0005445,visceral leishmaniasis
+EFO_0005204,http://purl.obolibrary.org/obo/MONDO_0005452,bulimia nervosa
+EFO_0005222,http://purl.obolibrary.org/obo/MONDO_0018695,avian influenza
+EFO_0005223,http://purl.obolibrary.org/obo/MONDO_0003763,acute stress disorder
+EFO_0005224,http://purl.obolibrary.org/obo/MONDO_0019186,Q fever
+EFO_0005225,http://purl.obolibrary.org/obo/MONDO_0005459,human African trypanosomiasis
+EFO_0005239,http://purl.obolibrary.org/obo/MONDO_0005463,aortic valve calcification
+EFO_0005242,http://purl.obolibrary.org/obo/MONDO_0005465,methamphetamine-induced psychosis
+EFO_0005252,http://purl.obolibrary.org/obo/MONDO_0005469,orthostatic hypotension
+EFO_0005279,http://purl.obolibrary.org/obo/MONDO_0005473,temporomandibular joint disorder
+EFO_0005287,http://purl.obolibrary.org/obo/MONDO_0009975,reticulum cell sarcoma
+EFO_0005304,http://purl.obolibrary.org/obo/MONDO_0014500,atrial conduction disease
+EFO_0005400,http://purl.obolibrary.org/obo/MONDO_0005483,chemotherapy-induced alopecia
+EFO_0005410,http://purl.obolibrary.org/obo/MONDO_0005486,tooth agenesis
+EFO_0005423,http://purl.obolibrary.org/obo/MONDO_0005488,adolescent idiopathic scoliosis
+EFO_0005424,http://purl.obolibrary.org/obo/MONDO_0005489,dyslexia
+EFO_0005425,http://purl.obolibrary.org/obo/MONDO_0014184,specific language impairment 5
+EFO_0005524,http://purl.obolibrary.org/obo/MONDO_0005490,large artery stroke
+EFO_0005529,http://purl.obolibrary.org/obo/MONDO_0005491,Chagas cardiomyopathy
+EFO_0005542,http://purl.obolibrary.org/obo/MONDO_0005498,botulism
+EFO_0005549,http://purl.obolibrary.org/obo/MONDO_0005504,diphtheria
+EFO_0005551,http://purl.obolibrary.org/obo/MONDO_0005505,dysembryoplastic neuroepithelial tumor
+EFO_0005555,http://purl.obolibrary.org/obo/MONDO_0010315,T-B+ severe combined immunodeficiency due to gamma chain deficiency
+EFO_0005556,http://purl.obolibrary.org/obo/MONDO_0007745,Gilbert syndrome
+EFO_0005557,http://purl.obolibrary.org/obo/MONDO_0005507,gingival cancer
+EFO_0005565,http://purl.obolibrary.org/obo/MONDO_0005511,janus kinase-3 deficiency
+EFO_0005567,http://purl.obolibrary.org/obo/MONDO_0005512,malignant peritoneal mesothelioma
+EFO_0005576,http://purl.obolibrary.org/obo/MONDO_0008228,pernicious anemia
+EFO_0005581,http://purl.obolibrary.org/obo/MONDO_0010564,red-green color blindness
+EFO_0005585,http://purl.obolibrary.org/obo/MONDO_0019345,shigellosis
+EFO_0005593,http://purl.obolibrary.org/obo/MONDO_0005526,tetanus
+EFO_0005612,http://purl.obolibrary.org/obo/MONDO_0005531,morphine dependence
+EFO_0005622,http://purl.obolibrary.org/obo/MONDO_0005532,Crohn's colitis
+EFO_0005623,http://purl.obolibrary.org/obo/MONDO_0005533,distal colitis
+EFO_0005624,http://purl.obolibrary.org/obo/MONDO_0005534,ileocolitis
+EFO_0005626,http://purl.obolibrary.org/obo/MONDO_0005536,pancolitis
+EFO_0005628,http://purl.obolibrary.org/obo/MONDO_0005538,proctitis
+EFO_0005672,http://purl.obolibrary.org/obo/MONDO_0005542,acute coronary syndrome
+EFO_0005676,http://purl.obolibrary.org/obo/MONDO_0016264,autoimmune hepatitis
+EFO_0005678,http://purl.obolibrary.org/obo/MONDO_0005544,hippocampal sclerosis of aging
+EFO_0005687,http://purl.obolibrary.org/obo/MONDO_0005546,fibromyalgia
+EFO_0005717,http://purl.obolibrary.org/obo/MONDO_0018161,non-hereditary retinoblastoma
+EFO_0005758,http://purl.obolibrary.org/obo/MONDO_0005555,cycloplegia
+EFO_0005761,http://purl.obolibrary.org/obo/MONDO_0005556,lupus nephritis
+EFO_0005783,http://purl.obolibrary.org/obo/MONDO_0005563,nut midline carcinoma
+EFO_0005799,http://purl.obolibrary.org/obo/MONDO_0005566,neonatal abstinence syndrome
+EFO_0005801,http://purl.obolibrary.org/obo/MONDO_0005568,cholesterol embolism
+EFO_0005840,http://purl.obolibrary.org/obo/MONDO_0007067,pyruvate kinase hyperactivity
+EFO_0005846,http://purl.obolibrary.org/obo/MONDO_0005576,cryoglobulinemia
+EFO_0005895,http://purl.obolibrary.org/obo/MONDO_0011230,ossification of the posterior longitudinal ligament of the spine
+EFO_0005924,http://purl.obolibrary.org/obo/MONDO_0005582,binge eating disorder
+EFO_0006352,http://purl.obolibrary.org/obo/MONDO_0005595,laryngeal squamous cell carcinoma
+EFO_0006475,http://purl.obolibrary.org/obo/MONDO_0018689,plasma cell leukemia
+EFO_0006505,http://purl.obolibrary.org/obo/MONDO_0005607,chronic bronchitis
+EFO_0006511,http://purl.obolibrary.org/obo/MONDO_0005610,Kashin-Beck disease
+EFO_0006513,http://purl.obolibrary.org/obo/MONDO_0021001,hemochromatosis type 1
+EFO_0006718,http://purl.obolibrary.org/obo/MONDO_0003355,ovary leiomyosarcoma
+EFO_0006719,http://purl.obolibrary.org/obo/MONDO_0005613,mesonephric adenocarcinoma
+EFO_0006732,http://purl.obolibrary.org/obo/MONDO_0005614,pancreatic adenosquamous carcinoma
+EFO_0006738,http://purl.obolibrary.org/obo/MONDO_0005615,plasmacytoma
+EFO_0006740,http://purl.obolibrary.org/obo/MONDO_0005616,pulmonary mucoepidermoid carcinoma
+EFO_0006789,http://purl.obolibrary.org/obo/MONDO_0005619,typhoid fever
+EFO_0006792,http://purl.obolibrary.org/obo/MONDO_0007488,Lewy body dementia
+EFO_0006813,http://purl.obolibrary.org/obo/MONDO_0005624,atrophic thyroiditis
+EFO_0006857,http://purl.obolibrary.org/obo/MONDO_0005625,cerebral malaria
+EFO_0006861,http://purl.obolibrary.org/obo/MONDO_0005628,male breast carcinoma
+EFO_0006862,http://purl.obolibrary.org/obo/MONDO_0007972,Meniere disease
+EFO_0006888,http://purl.obolibrary.org/obo/MONDO_0024291,vascular malformation
+EFO_0006891,http://purl.obolibrary.org/obo/MONDO_0003725,breast adenosis
+EFO_0007126,http://purl.obolibrary.org/obo/MONDO_0005629,Acanthamoeba keratitis
+EFO_0007129,http://purl.obolibrary.org/obo/MONDO_0005632,acute chest syndrome
+EFO_0007135,http://purl.obolibrary.org/obo/MONDO_0019355,adult-onset Still disease
+EFO_0007140,http://purl.obolibrary.org/obo/MONDO_0015243,allergic bronchopulmonary aspergillosis
+EFO_0007141,http://purl.obolibrary.org/obo/MONDO_0005642,atopic conjunctivitis
+EFO_0007143,http://purl.obolibrary.org/obo/MONDO_0011655,alveolar soft part sarcoma
+EFO_0007145,http://purl.obolibrary.org/obo/MONDO_0005645,ancylostomiasis
+EFO_0007147,http://purl.obolibrary.org/obo/MONDO_0005647,anogenital human papillomavirus infection
+EFO_0007148,http://purl.obolibrary.org/obo/MONDO_0005648,aortic valve insufficiency
+EFO_0007149,http://purl.obolibrary.org/obo/MONDO_0005649,appendicitis
+EFO_0007153,http://purl.obolibrary.org/obo/MONDO_0016466,asbestosis
+EFO_0007159,http://purl.obolibrary.org/obo/MONDO_0005659,atrophic rhinitis
+EFO_0007160,http://purl.obolibrary.org/obo/MONDO_0008558,autoimmune thrombocytopenic purpura
+EFO_0007164,http://purl.obolibrary.org/obo/MONDO_0007416,Balkan nephropathy
+EFO_0007168,http://purl.obolibrary.org/obo/MONDO_0015274,chronic beryllium disease
+EFO_0007169,http://purl.obolibrary.org/obo/MONDO_0005667,biliary dyskinesia
+EFO_0007173,http://purl.obolibrary.org/obo/MONDO_0005671,Blastocystis infectious disease
+EFO_0007174,http://purl.obolibrary.org/obo/MONDO_0005672,blastomycosis
+EFO_0007178,http://purl.obolibrary.org/obo/MONDO_0005676,borna disease
+EFO_0007183,http://purl.obolibrary.org/obo/MONDO_0015265,bronchiolitis obliterans syndrome
+EFO_0007184,http://purl.obolibrary.org/obo/MONDO_0005682,bronchopneumonia
+EFO_0007185,http://purl.obolibrary.org/obo/MONDO_0005683,brucellosis
+EFO_0007187,http://purl.obolibrary.org/obo/MONDO_0019082,bullous pemphigoid
+EFO_0007190,http://purl.obolibrary.org/obo/MONDO_0005688,campylobacteriosis
+EFO_0007191,http://purl.obolibrary.org/obo/MONDO_0005689,cannabis dependence
+EFO_0007193,http://purl.obolibrary.org/obo/MONDO_0009376,carbamoyl phosphate synthetase I deficiency disease
+EFO_0007196,http://purl.obolibrary.org/obo/MONDO_0005693,cauda equina syndrome
+EFO_0007200,http://purl.obolibrary.org/obo/MONDO_0005697,cerebral toxoplasmosis
+EFO_0007202,http://purl.obolibrary.org/obo/MONDO_0005698,cervical incompetence
+EFO_0007204,http://purl.obolibrary.org/obo/MONDO_0005700,chickenpox
+EFO_0007207,http://purl.obolibrary.org/obo/MONDO_0015908,chromomycosis
+EFO_0007208,http://purl.obolibrary.org/obo/MONDO_0015943,eosinophilic granulomatosis with polyangiitis
+EFO_0007211,http://purl.obolibrary.org/obo/MONDO_0005706,coccidioidomycosis
+EFO_0007214,http://purl.obolibrary.org/obo/MONDO_0005709,common cold
+EFO_0007220,http://purl.obolibrary.org/obo/MONDO_0005715,congenital toxoplasmosis
+EFO_0007224,http://purl.obolibrary.org/obo/MONDO_0005719,Coronavinae infectious disease
+EFO_0007227,http://purl.obolibrary.org/obo/MONDO_0005722,croup
+EFO_0007228,http://purl.obolibrary.org/obo/MONDO_0005723,Cryptococcal meningitis
+EFO_0007231,http://purl.obolibrary.org/obo/MONDO_0015484,cysticercosis
+EFO_0007232,http://purl.obolibrary.org/obo/MONDO_0018769,isosporiasis
+EFO_0007236,http://purl.obolibrary.org/obo/MONDO_0007127,diffuse idiopathic skeletal hyperostosis
+EFO_0007243,http://purl.obolibrary.org/obo/MONDO_0005737,Ebola hemorrhagic fever
+EFO_0007244,http://purl.obolibrary.org/obo/MONDO_0009144,Ebstein anomaly
+EFO_0007245,http://purl.obolibrary.org/obo/MONDO_0005738,echinococcosis
+EFO_0007251,http://purl.obolibrary.org/obo/MONDO_0009169,endocardial fibroelastosis
+EFO_0007257,http://purl.obolibrary.org/obo/MONDO_0005749,eosinophilic pneumonia
+EFO_0007262,http://purl.obolibrary.org/obo/MONDO_0005754,epilepsy with generalized tonic-clonic seizures
+EFO_0007265,http://purl.obolibrary.org/obo/MONDO_0005757,eumycotic mycetoma
+EFO_0007269,http://purl.obolibrary.org/obo/MONDO_0007603,Felty syndrome
+EFO_0007272,http://purl.obolibrary.org/obo/MONDO_0005761,filarial elephantiasis
+EFO_0007276,http://purl.obolibrary.org/obo/MONDO_0005764,follicular dendritic cell sarcoma
+EFO_0007282,http://purl.obolibrary.org/obo/MONDO_0005770,genital herpes
+EFO_0007283,http://purl.obolibrary.org/obo/MONDO_0005771,geographic tongue
+EFO_0007285,http://purl.obolibrary.org/obo/MONDO_0005773,Gerstmann syndrome
+EFO_0007287,http://purl.obolibrary.org/obo/MONDO_0005775,G6PD deficiency
+EFO_0007290,http://purl.obolibrary.org/obo/MONDO_0009303,anti-glomerular basement membrane disease
+EFO_0007294,http://purl.obolibrary.org/obo/MONDO_0005779,"hand, foot and mouth disease"
+EFO_0007297,http://purl.obolibrary.org/obo/MONDO_0008585,HELLP syndrome
+EFO_0007298,http://purl.obolibrary.org/obo/MONDO_0005783,hemopericardium
+EFO_0007300,http://purl.obolibrary.org/obo/MONDO_0005785,henipavirus infectious disease
+EFO_0007303,http://purl.obolibrary.org/obo/MONDO_0005788,hepatitis E virus infection
+EFO_0007304,http://purl.obolibrary.org/obo/MONDO_0005789,hepatitis D virus infection
+EFO_0007305,http://purl.obolibrary.org/obo/MONDO_0005790,hepatitis A virus infection
+EFO_0007306,http://purl.obolibrary.org/obo/MONDO_0005791,herpangina
+EFO_0007310,http://purl.obolibrary.org/obo/MONDO_0018312,histoplasmosis
+EFO_0007311,http://purl.obolibrary.org/obo/MONDO_0005796,HIV enteropathy
+EFO_0007312,http://purl.obolibrary.org/obo/MONDO_0005797,HIV wasting syndrome
+EFO_0007313,http://purl.obolibrary.org/obo/MONDO_0005798,HIV-associated nephropathy
+EFO_0007314,http://purl.obolibrary.org/obo/MONDO_0005799,hookworm infectious disease
+EFO_0007324,http://purl.obolibrary.org/obo/MONDO_0005808,inclusion conjunctivitis
+EFO_0007326,http://purl.obolibrary.org/obo/MONDO_0005810,infectious mononucleosis
+EFO_0007329,http://purl.obolibrary.org/obo/MONDO_0005813,interdigitating dendritic cell sarcoma
+EFO_0007332,http://purl.obolibrary.org/obo/MONDO_0019209,Japanese encephalitis
+EFO_0007336,http://purl.obolibrary.org/obo/MONDO_0019480,Langerhans cell sarcoma
+EFO_0007338,http://purl.obolibrary.org/obo/MONDO_0005820,Lassa fever
+EFO_0007340,http://purl.obolibrary.org/obo/MONDO_0005822,latent syphilis
+EFO_0007343,http://purl.obolibrary.org/obo/MONDO_0005824,Legionnaires' disease
+EFO_0007344,http://purl.obolibrary.org/obo/MONDO_0005825,leptospirosis
+EFO_0007346,http://purl.obolibrary.org/obo/MONDO_0005827,lipoatrophic diabetes
+EFO_0007351,http://purl.obolibrary.org/obo/MONDO_0005832,lymphangitis
+EFO_0007357,http://purl.obolibrary.org/obo/MONDO_0005838,mansonelliasis
+EFO_0007358,http://purl.obolibrary.org/obo/MONDO_0020500,Marburg hemorrhagic fever
+EFO_0007359,http://purl.obolibrary.org/obo/MONDO_0020334,mast cell leukemia
+EFO_0007363,http://purl.obolibrary.org/obo/MONDO_0005844,chalazion
+EFO_0007368,http://purl.obolibrary.org/obo/MONDO_0005848,miliary tuberculosis
+EFO_0007379,http://purl.obolibrary.org/obo/MONDO_0005859,mucocutaneous leishmaniasis
+EFO_0007380,http://purl.obolibrary.org/obo/MONDO_0019136,Zygomycosis
+EFO_0007381,http://purl.obolibrary.org/obo/MONDO_0005861,multidrug-resistant tuberculosis
+EFO_0007383,http://purl.obolibrary.org/obo/MONDO_0000989,mumps infectious disease
+EFO_0007386,http://purl.obolibrary.org/obo/MONDO_0005866,Mycobacterium avium complex disease
+EFO_0007387,http://purl.obolibrary.org/obo/MONDO_0005867,Mycoplasma pneumoniae pneumonia
+EFO_0007395,http://purl.obolibrary.org/obo/MONDO_0005875,Newcastle disease
+EFO_0007399,http://purl.obolibrary.org/obo/MONDO_0005879,ocular toxoplasmosis
+EFO_0007403,http://purl.obolibrary.org/obo/MONDO_0005883,ophthalmic herpes zoster
+EFO_0007404,http://purl.obolibrary.org/obo/MONDO_0005884,opisthorchiasis
+EFO_0007406,http://purl.obolibrary.org/obo/MONDO_0005886,oral candidiasis
+EFO_0007409,http://purl.obolibrary.org/obo/MONDO_0010703,ornithine carbamoyltransferase deficiency
+EFO_0007413,http://purl.obolibrary.org/obo/MONDO_0005890,osteitis fibrosa
+EFO_0007415,http://purl.obolibrary.org/obo/MONDO_0005892,otitis media with effusion
+EFO_0007417,http://purl.obolibrary.org/obo/MONDO_0005894,paracoccidioidomycosis
+EFO_0007418,http://purl.obolibrary.org/obo/MONDO_0005895,paragonimiasis
+EFO_0007421,http://purl.obolibrary.org/obo/MONDO_0005898,paronychia
+EFO_0007423,http://purl.obolibrary.org/obo/MONDO_0005900,parotitis
+EFO_0007426,http://purl.obolibrary.org/obo/MONDO_0005903,pericardial tuberculosis
+EFO_0007428,http://purl.obolibrary.org/obo/MONDO_0005905,periodic limb movement disorder
+EFO_0007429,http://purl.obolibrary.org/obo/MONDO_0005906,peritonsillar abscess
+EFO_0007430,http://purl.obolibrary.org/obo/MONDO_0005907,persian gulf syndrome
+EFO_0007440,http://purl.obolibrary.org/obo/MONDO_0005916,placenta accreta
+EFO_0007442,http://purl.obolibrary.org/obo/MONDO_0005918,placenta praevia
+EFO_0007443,http://purl.obolibrary.org/obo/MONDO_0005919,placental insufficiency
+EFO_0007444,http://purl.obolibrary.org/obo/MONDO_0005920,Plasmodium falciparum malaria
+EFO_0007445,http://purl.obolibrary.org/obo/MONDO_0005921,Plasmodium vivax malaria
+EFO_0007448,http://purl.obolibrary.org/obo/MONDO_0019121,pneumocystosis
+EFO_0007451,http://purl.obolibrary.org/obo/MONDO_0005927,polyomavirus infectious disease
+EFO_0007453,http://purl.obolibrary.org/obo/MONDO_0005929,postpartum depression
+EFO_0007454,http://purl.obolibrary.org/obo/MONDO_0017416,postpoliomyelitis syndrome
+EFO_0007455,http://purl.obolibrary.org/obo/MONDO_0016318,progressive multifocal leukoencephalopathy
+EFO_0007460,http://purl.obolibrary.org/obo/MONDO_0017376,reactive arthritis
+EFO_0007462,http://purl.obolibrary.org/obo/MONDO_0005937,REM sleep behavior disorder
+EFO_0007463,http://purl.obolibrary.org/obo/MONDO_0005938,renal tuberculosis
+EFO_0007478,http://purl.obolibrary.org/obo/MONDO_0005953,scirrhous adenocarcinoma
+EFO_0007480,http://purl.obolibrary.org/obo/MONDO_0019365,scrub typhus
+EFO_0007487,http://purl.obolibrary.org/obo/MONDO_0005962,skeletal tuberculosis
+EFO_0007488,http://purl.obolibrary.org/obo/MONDO_0005963,sparganosis
+EFO_0007490,http://purl.obolibrary.org/obo/MONDO_0005965,spinal stenosis
+EFO_0007493,http://purl.obolibrary.org/obo/MONDO_0008475,spondylolisthesis
+EFO_0007495,http://purl.obolibrary.org/obo/MONDO_0005969,st. Louis encephalitis
+EFO_0007496,http://purl.obolibrary.org/obo/MONDO_0005970,staphylococcal pneumonia
+EFO_0007498,http://purl.obolibrary.org/obo/MONDO_0008491,stiff-person syndrome
+EFO_0007499,http://purl.obolibrary.org/obo/MONDO_0005972,streptococcal pneumonia
+EFO_0007501,http://purl.obolibrary.org/obo/MONDO_0005974,strongyloidiasis
+EFO_0007502,http://purl.obolibrary.org/obo/MONDO_0009835,subacute sclerosing panencephalitis
+EFO_0007503,http://purl.obolibrary.org/obo/MONDO_0005975,suppurative otitis media
+EFO_0007506,http://purl.obolibrary.org/obo/MONDO_0005978,theileriasis
+EFO_0007510,http://purl.obolibrary.org/obo/MONDO_0005982,tinea infection
+EFO_0007512,http://purl.obolibrary.org/obo/MONDO_0005984,tinea pedis
+EFO_0007527,http://purl.obolibrary.org/obo/MONDO_0008039,tropical spastic paraparesis
+EFO_0007528,http://purl.obolibrary.org/obo/MONDO_0005999,tuberculous empyema
+EFO_0007529,http://purl.obolibrary.org/obo/MONDO_0006000,tuberculous peritonitis
+EFO_0007530,http://purl.obolibrary.org/obo/MONDO_0006001,urinary schistosomiasis
+EFO_0007533,http://purl.obolibrary.org/obo/MONDO_0006004,vasomotor rhinitis
+EFO_0007535,http://purl.obolibrary.org/obo/MONDO_0006006,verrucous carcinoma
+EFO_0007537,http://purl.obolibrary.org/obo/MONDO_0006008,vestibular neuronitis
+EFO_0007541,http://purl.obolibrary.org/obo/MONDO_0006012,viral pneumonia
+EFO_0007543,http://purl.obolibrary.org/obo/MONDO_0006014,vulvovaginal candidiasis
+EFO_0007549,http://purl.obolibrary.org/obo/MONDO_0019610,Zollinger-Ellison syndrome
+EFO_0008490,http://purl.obolibrary.org/obo/MONDO_0002670,ampulla of vater adenocarcinoma
+EFO_0008507,http://purl.obolibrary.org/obo/MONDO_0018301,interstitial cystitis
+EFO_0008508,http://purl.obolibrary.org/obo/MONDO_0002791,large cell medulloblastoma
+EFO_0008510,http://purl.obolibrary.org/obo/MONDO_0019632,Lyme disease
+EFO_0008515,http://purl.obolibrary.org/obo/MONDO_0000930,nodular malignant melanoma
+EFO_0008516,http://purl.obolibrary.org/obo/MONDO_0019613,non-functioning pituitary adenoma
+EFO_0008518,http://purl.obolibrary.org/obo/MONDO_0019735,polymyalgia rheumatica
+EFO_0008520,http://purl.obolibrary.org/obo/MONDO_0000451,primary progressive multiple sclerosis
+EFO_0008522,http://purl.obolibrary.org/obo/MONDO_0000450,secondary progressive multiple sclerosis
+EFO_0008533,http://purl.obolibrary.org/obo/MONDO_0002268,dyspepsia
+EFO_0008545,http://purl.obolibrary.org/obo/MONDO_0002489,malignant breast phyllodes tumor
+EFO_0008583,http://purl.obolibrary.org/obo/MONDO_0004781,acute myocardial infarction
+EFO_0008590,http://purl.obolibrary.org/obo/MONDO_0004766,status asthmaticus
+EFO_0008601,http://purl.obolibrary.org/obo/MONDO_0019324,pemphigus foliaceus
+EFO_0008602,http://purl.obolibrary.org/obo/MONDO_0018974,paraneoplastic pemphigus
+EFO_0008610,http://purl.obolibrary.org/obo/MONDO_0008109,ocular cicatricial pemphigoid
+EFO_0008623,http://purl.obolibrary.org/obo/MONDO_0001442,dysthymic disorder
+EFO_0009005,http://purl.obolibrary.org/obo/MONDO_0001119,premature menopause
+EFO_0009028,http://purl.obolibrary.org/obo/MONDO_0008828,camptodactyly-arthropathy-coxa vara-pericarditis syndrome
+EFO_0009029,http://purl.obolibrary.org/obo/MONDO_0019165,central precocious puberty
+EFO_0009052,http://purl.obolibrary.org/obo/MONDO_0011014,pleuropulmonary blastoma
+EFO_0009059,http://purl.obolibrary.org/obo/MONDO_0014776,spinocerebellar ataxia type 42
+EFO_0009082,http://purl.obolibrary.org/obo/MONDO_0007564,pilomatrixoma
+EFO_0009152,http://purl.obolibrary.org/obo/MONDO_0030918,"intellectual disability, autosomal dominant 52"
+EFO_0009158,http://purl.obolibrary.org/obo/MONDO_0014960,"encephalopathy, progressive, early-onset, with brain edema and/or leukoencephalopathy"
+EFO_0009160,http://purl.obolibrary.org/obo/MONDO_0009477,Stromme syndrome
+EFO_0009190,http://purl.obolibrary.org/obo/MONDO_0010138,thyrotoxicosis
+EFO_0009191,http://purl.obolibrary.org/obo/MONDO_0001252,Plummer disease
+EFO_0009200,http://purl.obolibrary.org/obo/MONDO_0019944,Eisenmenger syndrome
+EFO_0009254,http://purl.obolibrary.org/obo/MONDO_0003235,optic nerve glioma
+EFO_0009267,http://purl.obolibrary.org/obo/MONDO_0045057,delirium
+EFO_0009300,http://purl.obolibrary.org/obo/MONDO_0060629,"neurodevelopmental disorder with or without hyperkinetic movements and seizures, autosomal recessive"
+EFO_0009301,http://purl.obolibrary.org/obo/MONDO_0015004,"dystonia 28, childhood-onset"
+EFO_0009302,http://purl.obolibrary.org/obo/MONDO_0015008,"amelogenesis imperfecta, type 1J"
+EFO_0009321,http://purl.obolibrary.org/obo/MONDO_0004728,diabetic macular edema
+EFO_0009322,http://purl.obolibrary.org/obo/MONDO_0001660,proliferative diabetic retinopathy
+EFO_0009383,http://purl.obolibrary.org/obo/MONDO_0060714,"tumoral calcinosis, hyperphosphatemic, familial, 2"
+EFO_0009384,http://purl.obolibrary.org/obo/MONDO_0060715,"tumoral calcinosis, hyperphosphatemic, familial, 3"
+EFO_0009441,http://purl.obolibrary.org/obo/MONDO_0100280,Waldenstrom macroglobulinemia
+EFO_0009454,http://purl.obolibrary.org/obo/MONDO_0001126,gastric ulcer
+EFO_0009456,http://purl.obolibrary.org/obo/MONDO_0043233,exfoliative dermatitis
+EFO_0009478,http://purl.obolibrary.org/obo/MONDO_0021420,polyp of vocal cord
+EFO_0009482,http://purl.obolibrary.org/obo/MONDO_0000775,drug allergy
+EFO_0009530,http://purl.obolibrary.org/obo/MONDO_0002476,anuria
+EFO_0009538,http://purl.obolibrary.org/obo/MONDO_0007691,"Guillain-Barre syndrome, familial"
+EFO_0009545,http://purl.obolibrary.org/obo/MONDO_0001221,esophageal varices
+EFO_0009552,http://purl.obolibrary.org/obo/MONDO_0004872,hemorrhoid
+EFO_0009570,http://purl.obolibrary.org/obo/MONDO_0003648,tympanic membrane disorder
+EFO_0009610,http://purl.obolibrary.org/obo/MONDO_0008481,"spondylosis, cervical"
+EFO_0009645,http://purl.obolibrary.org/obo/MONDO_0014857,"neurodevelopmental disorder with or without anomalies of the brain, eye, or heart"
+EFO_0009650,http://purl.obolibrary.org/obo/MONDO_0014535,hyperproinsulinemia
+EFO_0009657,http://purl.obolibrary.org/obo/MONDO_0020600,acute pharyngitis
+EFO_0009677,http://purl.obolibrary.org/obo/MONDO_0003718,occlusion precerebral artery
+EFO_0009687,http://purl.obolibrary.org/obo/MONDO_0003117,somatoform disorder
+EFO_0009692,http://purl.obolibrary.org/obo/MONDO_0043862,voice disorders
+EFO_0009732,http://purl.obolibrary.org/obo/MONDO_0019437,enthesitis-related juvenile idiopathic arthritis
+EFO_0009780,http://purl.obolibrary.org/obo/MONDO_0000618,Her2-receptor negative breast cancer
+EFO_0009904,http://purl.obolibrary.org/obo/MONDO_0054573,Lopes-Maciel-Rodan syndrome
+EFO_0009907,http://purl.obolibrary.org/obo/MONDO_0007608,desmoid tumor
+EFO_0010580,http://purl.obolibrary.org/obo/MONDO_0019467,CD4+/CD56+ hematodermic neoplasm
+EFO_1000012,http://purl.obolibrary.org/obo/MONDO_0014262,Rienhoff syndrome
+EFO_1000013,http://purl.obolibrary.org/obo/MONDO_0006021,Prinzmetal angina
+EFO_1000015,http://purl.obolibrary.org/obo/MONDO_0016505,aldosterone-producing adrenal cortex adenoma
+EFO_1000026,http://purl.obolibrary.org/obo/MONDO_0006033,diffuse intrinsic pontine glioma
+EFO_1000029,http://purl.obolibrary.org/obo/MONDO_0006034,gastric adenosquamous carcinoma
+EFO_1000030,http://purl.obolibrary.org/obo/MONDO_0006035,gastric tubular adenocarcinoma
+EFO_1000032,http://purl.obolibrary.org/obo/MONDO_0006036,granulosa cell tumor
+EFO_1000035,http://purl.obolibrary.org/obo/MONDO_0006039,infectious colitis
+EFO_1000037,http://purl.obolibrary.org/obo/MONDO_0006041,lung carcinoid tumor
+EFO_1000039,http://purl.obolibrary.org/obo/MONDO_0006042,meningeal tuberculosis
+EFO_1000041,http://purl.obolibrary.org/obo/MONDO_0006044,nephrosclerosis
+EFO_1000043,http://purl.obolibrary.org/obo/MONDO_0006046,ovarian serous cystadenocarcinoma
+EFO_1000054,http://purl.obolibrary.org/obo/MONDO_0000951,thymus lymphoma
+EFO_1000058,http://purl.obolibrary.org/obo/MONDO_0006060,nasopharyngeal squamous cell carcinoma
+EFO_1000063,http://purl.obolibrary.org/obo/MONDO_0006065,lactose intolerance adult type
+EFO_1000066,http://purl.obolibrary.org/obo/MONDO_0006068,ACTH-producing pituitary gland adenoma
+EFO_1000067,http://purl.obolibrary.org/obo/MONDO_0006069,ACTH-producing pituitary gland carcinoma
+EFO_1000071,http://purl.obolibrary.org/obo/MONDO_0003185,adenoid cystic breast carcinoma
+EFO_1000072,http://purl.obolibrary.org/obo/MONDO_0006073,adenomatoid odontogenic tumor
+EFO_1000074,http://purl.obolibrary.org/obo/MONDO_0006075,adrenal gland myelolipoma
+EFO_1000075,http://purl.obolibrary.org/obo/MONDO_0006076,adrenal gland neuroblastoma
+EFO_1000078,http://purl.obolibrary.org/obo/MONDO_0006079,ameloblastic carcinoma
+EFO_1000080,http://purl.obolibrary.org/obo/MONDO_0006081,anal melanoma
+EFO_1000081,http://purl.obolibrary.org/obo/MONDO_0006082,anal squamous cell carcinoma
+EFO_1000084,http://purl.obolibrary.org/obo/MONDO_0006646,angioleiomyoma
+EFO_1000085,http://purl.obolibrary.org/obo/MONDO_0006085,angiolipoma
+EFO_1000087,http://purl.obolibrary.org/obo/MONDO_0006086,angiomyxoma
+EFO_1000097,http://purl.obolibrary.org/obo/MONDO_0006095,atypical carcinoid tumor
+EFO_1000098,http://purl.obolibrary.org/obo/MONDO_0006096,atypical endometrial hyperplasia
+EFO_1000099,http://purl.obolibrary.org/obo/MONDO_0006097,atypical lipomatous tumor
+EFO_1000100,http://purl.obolibrary.org/obo/MONDO_0006098,atypical lobular breast hyperplasia
+EFO_1000102,http://purl.obolibrary.org/obo/MONDO_0019461,B-cell prolymphocytic leukemia
+EFO_1000106,http://purl.obolibrary.org/obo/MONDO_0006103,benign adrenal gland pheochromocytoma
+EFO_1000107,http://purl.obolibrary.org/obo/MONDO_0021451,benign neoplasm of brain
+EFO_1000123,http://purl.obolibrary.org/obo/MONDO_0006108,bile duct adenoma
+EFO_1000126,http://purl.obolibrary.org/obo/MONDO_0006111,bladder flat intraepithelial lesion
+EFO_1000127,http://purl.obolibrary.org/obo/MONDO_0006112,bladder inflammatory myofibroblastic tumor
+EFO_1000129,http://purl.obolibrary.org/obo/MONDO_0004114,urinary bladder small cell neuroendocrine carcinoma
+EFO_1000131,http://purl.obolibrary.org/obo/MONDO_0006115,"blast phase chronic myelogenous leukemia, BCR-ABL1 positive"
+EFO_1000139,http://purl.obolibrary.org/obo/MONDO_0020662,borderline ovarian serous tumor
+EFO_1000140,http://purl.obolibrary.org/obo/MONDO_0016093,borderline epithelial tumor of ovary
+EFO_1000144,http://purl.obolibrary.org/obo/MONDO_0006117,breast diffuse large B-cell lymphoma
+EFO_1000147,http://purl.obolibrary.org/obo/MONDO_0006120,C-cell hyperplasia
+EFO_1000150,http://purl.obolibrary.org/obo/MONDO_0006123,cardiac rhabdomyoma
+EFO_1000156,http://purl.obolibrary.org/obo/MONDO_0006128,central nervous system anaplastic large cell lymphoma
+EFO_1000162,http://purl.obolibrary.org/obo/MONDO_0006134,cervical adenosquamous carcinoma
+EFO_1000163,http://purl.obolibrary.org/obo/MONDO_0006135,cervical clear cell adenocarcinoma
+EFO_1000166,http://purl.obolibrary.org/obo/MONDO_0006137,cervical intraepithelial neoplasia grade 2/3
+EFO_1000171,http://purl.obolibrary.org/obo/MONDO_0006142,cervical small cell carcinoma
+EFO_1000179,http://purl.obolibrary.org/obo/MONDO_0019451,chronic neutrophilic leukemia
+EFO_1000183,http://purl.obolibrary.org/obo/MONDO_0006151,colon dysplasia
+EFO_1000184,http://purl.obolibrary.org/obo/MONDO_0006152,colon inflammatory polyp
+EFO_1000189,http://purl.obolibrary.org/obo/MONDO_0006156,colon sessile serrated adenoma/polyp
+EFO_1000191,http://purl.obolibrary.org/obo/MONDO_0006158,colorectal diffuse large B-cell lymphoma
+EFO_1000192,http://purl.obolibrary.org/obo/MONDO_0006159,colorectal gastrointestinal stromal tumor
+EFO_1000196,http://purl.obolibrary.org/obo/MONDO_0006163,colorectal serrated adenocarcinoma
+EFO_1000199,http://purl.obolibrary.org/obo/MONDO_0006166,columnar cell hyperplasia of the breast
+EFO_1000204,http://purl.obolibrary.org/obo/MONDO_0002096,malignant conjunctival melanoma
+EFO_1000205,http://purl.obolibrary.org/obo/MONDO_0006172,conjunctival nevus
+EFO_1000206,http://purl.obolibrary.org/obo/MONDO_0006173,conjunctival squamous cell carcinoma
+EFO_1000208,http://purl.obolibrary.org/obo/MONDO_0006174,cortisol-producing adrenal cortex adenoma
+EFO_1000209,http://purl.obolibrary.org/obo/MONDO_0018907,craniopharyngioma
+EFO_1000215,http://purl.obolibrary.org/obo/MONDO_0006179,desmoplastic ameloblastoma
+EFO_1000220,http://purl.obolibrary.org/obo/MONDO_0006183,disseminated peritoneal leiomyomatosis
+EFO_1000229,http://purl.obolibrary.org/obo/MONDO_0006189,eccrine porocarcinoma
+EFO_1000231,http://purl.obolibrary.org/obo/MONDO_0006191,endometrial clear cell adenocarcinoma
+EFO_1000236,http://purl.obolibrary.org/obo/MONDO_0002747,endometrial mucinous adenocarcinoma
+EFO_1000237,http://purl.obolibrary.org/obo/MONDO_0006195,endometrial polyp
+EFO_1000238,http://purl.obolibrary.org/obo/MONDO_0006196,endometrial serous adenocarcinoma
+EFO_1000242,http://purl.obolibrary.org/obo/MONDO_0006199,endometrial undifferentiated carcinoma
+EFO_1000244,http://purl.obolibrary.org/obo/MONDO_0006200,epithelioid cell uveal melanoma
+EFO_1000249,http://purl.obolibrary.org/obo/MONDO_0008177,extramammary Paget disease
+EFO_1000250,http://purl.obolibrary.org/obo/MONDO_0021039,extraskeletal Ewing sarcoma/peripheral primitive neuroectodermal tumor
+EFO_1000252,http://purl.obolibrary.org/obo/MONDO_0006207,fallopian tube carcinosarcoma
+EFO_1000253,http://purl.obolibrary.org/obo/MONDO_0006208,fallopian tube serous adenocarcinoma
+EFO_1000256,http://purl.obolibrary.org/obo/MONDO_0006210,fibrolamellar hepatocellular carcinoma
+EFO_1000257,http://purl.obolibrary.org/obo/MONDO_0006211,fibrous hamartoma of infancy
+EFO_1000259,http://purl.obolibrary.org/obo/MONDO_0006212,flat urothelial hyperplasia
+EFO_1000261,http://purl.obolibrary.org/obo/MONDO_0006214,follicular variant thyroid gland papillary carcinoma
+EFO_1000262,http://purl.obolibrary.org/obo/MONDO_0006215,gallbladder adenocarcinoma
+EFO_1000263,http://purl.obolibrary.org/obo/MONDO_0006216,gallbladder adenoma
+EFO_1000264,http://purl.obolibrary.org/obo/MONDO_0006217,gallbladder adenosquamous carcinoma
+EFO_1000265,http://purl.obolibrary.org/obo/MONDO_0006218,gallbladder biliary intraepithelial neoplasia
+EFO_1000269,http://purl.obolibrary.org/obo/MONDO_0006222,gastric choriocarcinoma
+EFO_1000270,http://purl.obolibrary.org/obo/MONDO_0006223,gastric diffuse large B-cell lymphoma
+EFO_1000272,http://purl.obolibrary.org/obo/MONDO_0006225,gastric mantle cell lymphoma
+EFO_1000275,http://purl.obolibrary.org/obo/MONDO_0006227,gastric neuroendocrine tumor G1
+EFO_1000286,http://purl.obolibrary.org/obo/MONDO_0006237,granulocytic sarcoma
+EFO_1000287,http://purl.obolibrary.org/obo/MONDO_0006238,growth hormone-producing pituitary gland adenoma
+EFO_1000292,http://purl.obolibrary.org/obo/MONDO_0018666,hepatoblastoma
+EFO_1000293,http://purl.obolibrary.org/obo/MONDO_0006243,hepatoid adenocarcinoma
+EFO_1000294,http://purl.obolibrary.org/obo/MONDO_0006244,HER2 positive breast carcinoma
+EFO_1000295,http://purl.obolibrary.org/obo/MONDO_0006245,hidradenocarcinoma
+EFO_1000296,http://purl.obolibrary.org/obo/MONDO_0006246,high grade surface osteosarcoma
+EFO_1000300,http://purl.obolibrary.org/obo/MONDO_0006250,ileal neuroendocrine tumor G1
+EFO_1000303,http://purl.obolibrary.org/obo/MONDO_0004278,infiltrating bladder urothelial carcinoma sarcomatoid variant
+EFO_1000305,http://purl.obolibrary.org/obo/MONDO_0006255,intimal sarcoma
+EFO_1000308,http://purl.obolibrary.org/obo/MONDO_0006257,jejunal neuroendocrine tumor G1
+EFO_1000309,http://purl.obolibrary.org/obo/MONDO_0011908,juvenile myelomonocytic leukemia
+EFO_1000311,http://purl.obolibrary.org/obo/MONDO_0015534,juvenile xanthogranuloma
+EFO_1000314,http://purl.obolibrary.org/obo/MONDO_0006260,kidney medullary carcinoma
+EFO_1000316,http://purl.obolibrary.org/obo/MONDO_0004829,Krukenberg carcinoma
+EFO_1000317,http://purl.obolibrary.org/obo/MONDO_0006262,lacrimal gland adenoid cystic carcinoma
+EFO_1000318,http://purl.obolibrary.org/obo/MONDO_0018310,Langerhans cell histiocytosis
+EFO_1000319,http://purl.obolibrary.org/obo/MONDO_0006264,laryngeal adenoid cystic carcinoma
+EFO_1000321,http://purl.obolibrary.org/obo/MONDO_0006266,Leydig cell tumor
+EFO_1000323,http://purl.obolibrary.org/obo/MONDO_0006268,liver diffuse large B-cell lymphoma
+EFO_1000326,http://purl.obolibrary.org/obo/MONDO_0006270,lobular breast carcinoma in situ
+EFO_1000332,http://purl.obolibrary.org/obo/MONDO_0006275,lung giant cell carcinoma
+EFO_1000333,http://purl.obolibrary.org/obo/MONDO_0006276,lung inflammatory myofibroblastic tumor
+EFO_1000334,http://purl.obolibrary.org/obo/MONDO_0006277,lung lymphangioleiomyomatosis
+EFO_1000337,http://purl.obolibrary.org/obo/MONDO_0006280,lung sclerosing hemangioma
+EFO_1000338,http://purl.obolibrary.org/obo/MONDO_0006281,lung signet ring cell carcinoma
+EFO_1000339,http://purl.obolibrary.org/obo/MONDO_0006282,lymphangiosarcoma
+EFO_1000340,http://purl.obolibrary.org/obo/MONDO_0006283,lymphoepithelioma-like lung carcinoma
+EFO_1000348,http://purl.obolibrary.org/obo/MONDO_0006288,malignant adrenal gland pheochromocytoma
+EFO_1000364,http://purl.obolibrary.org/obo/MONDO_0019024,mast cell sarcoma
+EFO_1000365,http://purl.obolibrary.org/obo/MONDO_0006297,maxillary sinus adenoid cystic carcinoma
+EFO_1000367,http://purl.obolibrary.org/obo/MONDO_0001095,mediastinum neuroblastoma
+EFO_1000368,http://purl.obolibrary.org/obo/MONDO_0006300,medullomyoblastoma with myogenic differentiation
+EFO_1000373,http://purl.obolibrary.org/obo/MONDO_0006301,metanephric adenoma
+EFO_1000377,http://purl.obolibrary.org/obo/MONDO_0006302,micropapillary serous carcinoma
+EFO_1000380,http://purl.obolibrary.org/obo/MONDO_0003910,mixed cell uveal melanoma
+EFO_1000386,http://purl.obolibrary.org/obo/MONDO_0006309,mucinous gastric adenocarcinoma
+EFO_1000389,http://purl.obolibrary.org/obo/MONDO_0006312,myofibroma
+EFO_1000391,http://purl.obolibrary.org/obo/MONDO_0006314,nasal cavity polyp
+EFO_1000402,http://purl.obolibrary.org/obo/MONDO_0006324,normal breast-like subtype of breast carcinoma
+EFO_1000405,http://purl.obolibrary.org/obo/MONDO_0006327,ocular sebaceous carcinoma
+EFO_1000406,http://purl.obolibrary.org/obo/MONDO_0006328,odontogenic cyst
+EFO_1000407,http://purl.obolibrary.org/obo/MONDO_0006329,olfactory neuroblastoma
+EFO_1000412,http://purl.obolibrary.org/obo/MONDO_0003792,ovarian carcinosarcoma
+EFO_1000414,http://purl.obolibrary.org/obo/MONDO_0003481,dysgerminoma of ovary
+EFO_1000415,http://purl.obolibrary.org/obo/MONDO_0003581,ovarian embryonal carcinoma
+EFO_1000417,http://purl.obolibrary.org/obo/MONDO_0006336,ovarian endometrioid adenocarcinoma with squamous differentiation
+EFO_1000418,http://purl.obolibrary.org/obo/MONDO_0006337,ovarian endometriosis
+EFO_1000431,http://purl.obolibrary.org/obo/MONDO_0003795,ovarian small cell carcinoma
+EFO_1000435,http://purl.obolibrary.org/obo/MONDO_0006343,ovarian transitional cell carcinoma
+EFO_1000437,http://purl.obolibrary.org/obo/MONDO_0006344,ovarian yolk sac tumor
+EFO_1000438,http://purl.obolibrary.org/obo/MONDO_0006345,palmar fibromatosis
+EFO_1000439,http://purl.obolibrary.org/obo/MONDO_0006346,pancreatic acinar cell carcinoma
+EFO_1000456,http://purl.obolibrary.org/obo/MONDO_0012004,parathyroid gland carcinoma
+EFO_1000457,http://purl.obolibrary.org/obo/MONDO_0006354,parathyroid hyperplasia
+EFO_1000459,http://purl.obolibrary.org/obo/MONDO_0006356,parotid gland adenoid cystic carcinoma
+EFO_1000460,http://purl.obolibrary.org/obo/MONDO_0021331,carcinoma of parotid gland
+EFO_1000461,http://purl.obolibrary.org/obo/MONDO_0006357,parotid gland carcinoma ex pleomorphic adenoma
+EFO_1000463,http://purl.obolibrary.org/obo/MONDO_0006358,parotid gland squamous cell carcinoma
+EFO_1000475,http://purl.obolibrary.org/obo/MONDO_0016722,pineoblastoma
+EFO_1000479,http://purl.obolibrary.org/obo/MONDO_0006374,placental choriocarcinoma
+EFO_1000483,http://purl.obolibrary.org/obo/MONDO_0006377,pleural biphasic mesothelioma
+EFO_1000484,http://purl.obolibrary.org/obo/MONDO_0006378,pleural epithelioid mesothelioma
+EFO_1000486,http://purl.obolibrary.org/obo/MONDO_0006380,pleural sarcomatoid mesothelioma
+EFO_1000487,http://purl.obolibrary.org/obo/MONDO_0006381,plexiform ameloblastoma
+EFO_1000490,http://purl.obolibrary.org/obo/MONDO_0006383,"primary cutaneous diffuse large B-cell lymphoma, Leg type"
+EFO_1000491,http://purl.obolibrary.org/obo/MONDO_0018842,primary effusion lymphoma
+EFO_1000494,http://purl.obolibrary.org/obo/MONDO_0006386,primary peritoneal serous adenocarcinoma
+EFO_1000495,http://purl.obolibrary.org/obo/MONDO_0006387,primary pulmonary diffuse large B-cell lymphoma
+EFO_1000496,http://purl.obolibrary.org/obo/MONDO_0010911,prolactin-producing pituitary gland adenoma
+EFO_1000499,http://purl.obolibrary.org/obo/MONDO_0006390,prostate small cell carcinoma
+EFO_1000502,http://purl.obolibrary.org/obo/MONDO_0006392,rectal hyperplastic polyp
+EFO_1000503,http://purl.obolibrary.org/obo/MONDO_0006393,rectal traditional serrated adenoma
+EFO_1000505,http://purl.obolibrary.org/obo/MONDO_0006395,rectal tubulovillous adenoma
+EFO_1000506,http://purl.obolibrary.org/obo/MONDO_0006396,rectal villous adenoma
+EFO_1000508,http://purl.obolibrary.org/obo/MONDO_0006397,renal cell carcinoma associated with Xp11.2 translocations/TFE3 gene fusions
+EFO_1000509,http://purl.obolibrary.org/obo/MONDO_0021231,retina neoplasm
+EFO_1000510,http://purl.obolibrary.org/obo/MONDO_0006398,retroperitoneal inflammatory myofibroblastic tumor
+EFO_1000513,http://purl.obolibrary.org/obo/MONDO_0006400,salivary gland acinic cell carcinoma
+EFO_1000515,http://purl.obolibrary.org/obo/MONDO_0006402,salivary gland basal cell adenocarcinoma
+EFO_1000517,http://purl.obolibrary.org/obo/MONDO_0006404,salivary gland large cell carcinoma
+EFO_1000524,http://purl.obolibrary.org/obo/MONDO_0006409,signet ring cell gastric adenocarcinoma
+EFO_1000525,http://purl.obolibrary.org/obo/MONDO_0006410,simple endometrial hyperplasia
+EFO_1000527,http://purl.obolibrary.org/obo/MONDO_0006411,sinonasal undifferentiated carcinoma
+EFO_1000534,http://purl.obolibrary.org/obo/MONDO_0006417,small intestinal diffuse large B-cell lymphoma
+EFO_1000535,http://purl.obolibrary.org/obo/MONDO_0006418,small intestinal enteropathy-associated T-cell lymphoma
+EFO_1000540,http://purl.obolibrary.org/obo/MONDO_0006423,soft tissue chondroma
+EFO_1000543,http://purl.obolibrary.org/obo/MONDO_0002894,spinal chordoma
+EFO_1000544,http://purl.obolibrary.org/obo/MONDO_0003174,spinal cord astrocytoma
+EFO_1000547,http://purl.obolibrary.org/obo/MONDO_0006428,splenic diffuse large B-cell lymphoma
+EFO_1000550,http://purl.obolibrary.org/obo/MONDO_0019462,splenic marginal zone lymphoma
+EFO_1000552,http://purl.obolibrary.org/obo/MONDO_0019475,subcutaneous panniculitis-like T-cell lymphoma
+EFO_1000555,http://purl.obolibrary.org/obo/MONDO_0006436,submandibular gland adenoid cystic carcinoma
+EFO_1000557,http://purl.obolibrary.org/obo/MONDO_0006438,synovial chondromatosis
+EFO_1000558,http://purl.obolibrary.org/obo/MONDO_0019392,syringocystadenoma papilliferum
+EFO_1000559,http://purl.obolibrary.org/obo/MONDO_0020332,systemic mastocytosis with an associated clonal hematologic non-mast cell lineage disease
+EFO_1000560,http://purl.obolibrary.org/obo/MONDO_0019468,T-cell prolymphocytic leukemia
+EFO_1000562,http://purl.obolibrary.org/obo/MONDO_0002522,tenosynovial giant cell tumor
+EFO_1000563,http://purl.obolibrary.org/obo/MONDO_0006444,teratoma with malignant transformation
+EFO_1000564,http://purl.obolibrary.org/obo/MONDO_0003508,choriocarcinoma of testis
+EFO_1000565,http://purl.obolibrary.org/obo/MONDO_0006446,testicular embryonal carcinoma
+EFO_1000573,http://purl.obolibrary.org/obo/MONDO_0018193,testicular teratoma
+EFO_1000574,http://purl.obolibrary.org/obo/MONDO_0003402,testicular yolk sac tumor
+EFO_1000575,http://purl.obolibrary.org/obo/MONDO_0006450,therapy-related myeloid neoplasm
+EFO_1000579,http://purl.obolibrary.org/obo/MONDO_0003493,thymus squamous cell carcinoma
+EFO_1000580,http://purl.obolibrary.org/obo/MONDO_0006455,thymic undifferentiated carcinoma
+EFO_1000582,http://purl.obolibrary.org/obo/MONDO_0016975,thymoma type AB
+EFO_1000583,http://purl.obolibrary.org/obo/MONDO_0006458,thymoma type B3
+EFO_1000584,http://purl.obolibrary.org/obo/MONDO_0006459,thymoma type B1
+EFO_1000587,http://purl.obolibrary.org/obo/MONDO_0006462,thyroid gland diffuse large B-cell lymphoma
+EFO_1000593,http://purl.obolibrary.org/obo/MONDO_0006466,thyroid gland spindle cell tumor with thymus-like differentiation
+EFO_1000594,http://purl.obolibrary.org/obo/MONDO_0006467,thyroid gland squamous cell carcinoma
+EFO_1000595,http://purl.obolibrary.org/obo/MONDO_0006468,thyroid gland undifferentiated (anaplastic) carcinoma
+EFO_1000597,http://purl.obolibrary.org/obo/MONDO_0006470,tonsillar squamous cell carcinoma
+EFO_1000598,http://purl.obolibrary.org/obo/MONDO_0006471,tracheal adenoid cystic carcinoma
+EFO_1000600,http://purl.obolibrary.org/obo/MONDO_0001419,trachea squamous cell carcinoma
+EFO_1000607,http://purl.obolibrary.org/obo/MONDO_0006479,undifferentiated pancreatic carcinoma with osteoclast-like giant cells
+EFO_1000611,http://purl.obolibrary.org/obo/MONDO_0006483,urothelial dysplasia
+EFO_1000612,http://purl.obolibrary.org/obo/MONDO_0006484,usual ductal breast hyperplasia
+EFO_1000619,http://purl.obolibrary.org/obo/MONDO_0006489,vaginal melanoma
+EFO_1000620,http://purl.obolibrary.org/obo/MONDO_0006490,vaginal squamous cell carcinoma
+EFO_1000623,http://purl.obolibrary.org/obo/MONDO_0006491,vulvar lichen sclerosus
+EFO_1000625,http://purl.obolibrary.org/obo/MONDO_0006493,Warthin tumor
+EFO_1000633,http://purl.obolibrary.org/obo/MONDO_0006498,adenomatous colon polyp
+EFO_1000644,http://purl.obolibrary.org/obo/MONDO_0700081,newborn respiratory distress syndrome
+EFO_1000645,http://purl.obolibrary.org/obo/MONDO_0011479,postural orthostatic tachycardia syndrome
+EFO_1000648,http://purl.obolibrary.org/obo/MONDO_0000158,developmental dysplasia of the hip
+EFO_1000649,http://purl.obolibrary.org/obo/MONDO_0006512,estrogen-receptor positive breast cancer
+EFO_1000662,http://purl.obolibrary.org/obo/MONDO_0006521,acneiform dermatitis
+EFO_1000666,http://purl.obolibrary.org/obo/MONDO_0007048,acrokeratosis verruciformis
+EFO_1000667,http://purl.obolibrary.org/obo/MONDO_0007070,adiposis dolorosa
+EFO_1000670,http://purl.obolibrary.org/obo/MONDO_0006527,anhidrosis
+EFO_1000685,http://purl.obolibrary.org/obo/MONDO_0007448,familial dermatographia
+EFO_1000691,http://purl.obolibrary.org/obo/MONDO_0018747,acquired epidermolysis bullosa
+EFO_1000694,http://purl.obolibrary.org/obo/MONDO_0006545,erythema multiforme
+EFO_1000704,http://purl.obolibrary.org/obo/MONDO_0006554,granuloma annulare
+EFO_1000705,http://purl.obolibrary.org/obo/MONDO_0006555,granulomatous dermatitis
+EFO_1000706,http://purl.obolibrary.org/obo/MONDO_0006556,hand dermatosis
+EFO_1000708,http://purl.obolibrary.org/obo/MONDO_0007046,hereditary papulotranslucent acrokeratoderma
+EFO_1000722,http://purl.obolibrary.org/obo/MONDO_0018830,Kimura disease
+EFO_1000729,http://purl.obolibrary.org/obo/MONDO_0016566,loiasis
+EFO_1000738,http://purl.obolibrary.org/obo/MONDO_0006583,necrobiosis lipoidica
+EFO_1000740,http://purl.obolibrary.org/obo/MONDO_0006585,neurodermatitis
+EFO_1000747,http://purl.obolibrary.org/obo/MONDO_0006592,parapsoriasis
+EFO_1000753,http://purl.obolibrary.org/obo/MONDO_0006598,phototoxic dermatitis
+EFO_1000758,http://purl.obolibrary.org/obo/MONDO_0007047,punctate palmoplantar keratoderma type III
+EFO_1000760,http://purl.obolibrary.org/obo/MONDO_0006604,rosacea
+EFO_1000766,http://purl.obolibrary.org/obo/MONDO_0006610,skin atrophy
+EFO_1000775,http://purl.obolibrary.org/obo/MONDO_0006618,vibratory urticaria
+EFO_1000780,http://purl.obolibrary.org/obo/MONDO_0017227,autoimmune pancreatitis type 1
+EFO_1000781,http://purl.obolibrary.org/obo/MONDO_0006624,overactive bladder
+EFO_1000784,http://purl.obolibrary.org/obo/MONDO_0019124,microscopic polyangiitis
+EFO_1000785,http://purl.obolibrary.org/obo/MONDO_0017844,Sezary syndrome
+EFO_1000786,http://purl.obolibrary.org/obo/MONDO_0006629,"osteoarthritis, hip"
+EFO_1000787,http://purl.obolibrary.org/obo/MONDO_0006630,"osteoarthritis, spine"
+EFO_1000789,http://purl.obolibrary.org/obo/MONDO_0006632,"osteoarthritis, hand"
+EFO_1000794,http://purl.obolibrary.org/obo/MONDO_0006637,acute kidney tubular necrosis
+EFO_1000799,http://purl.obolibrary.org/obo/MONDO_0006641,afferent loop syndrome
+EFO_1000800,http://purl.obolibrary.org/obo/MONDO_0006642,alcohol withdrawal delirium
+EFO_1000801,http://purl.obolibrary.org/obo/MONDO_0006643,alcoholic cardiomyopathy
+EFO_1000802,http://purl.obolibrary.org/obo/MONDO_0006644,alcoholic liver cirrhosis
+EFO_1000805,http://purl.obolibrary.org/obo/MONDO_0011782,angioid streaks
+EFO_1000807,http://purl.obolibrary.org/obo/MONDO_0006647,anterior cerebral artery infarction
+EFO_1000809,http://purl.obolibrary.org/obo/MONDO_0006649,anterior ischemic optic neuropathy
+EFO_1000812,http://purl.obolibrary.org/obo/MONDO_0006652,anterolateral myocardial infarction
+EFO_1000816,http://purl.obolibrary.org/obo/MONDO_0006656,aortitis
+EFO_1000820,http://purl.obolibrary.org/obo/MONDO_0006659,arteriosclerosis obliterans
+EFO_1000824,http://purl.obolibrary.org/obo/MONDO_0006663,perinatal asphyxia
+EFO_1000826,http://purl.obolibrary.org/obo/MONDO_0006665,chronic atrophic gastritis
+EFO_1000827,http://purl.obolibrary.org/obo/MONDO_0006666,atrophy of thyroid
+EFO_1000830,http://purl.obolibrary.org/obo/MONDO_0006669,bacterial endocarditis
+EFO_1000838,http://purl.obolibrary.org/obo/MONDO_0006677,bile reflux
+EFO_1000841,http://purl.obolibrary.org/obo/MONDO_0006680,blue nevus
+EFO_1000845,http://purl.obolibrary.org/obo/MONDO_0006684,brain edema
+EFO_1000849,http://purl.obolibrary.org/obo/MONDO_0002807,bronchial neoplasm
+EFO_1000850,http://purl.obolibrary.org/obo/MONDO_0006687,burning mouth syndrome
+EFO_1000852,http://purl.obolibrary.org/obo/MONDO_0100347,carcinoid syndrome
+EFO_1000854,http://purl.obolibrary.org/obo/MONDO_0020572,complex regional pain syndrome type 2
+EFO_1000860,http://purl.obolibrary.org/obo/MONDO_0006694,cerebral atherosclerosis
+EFO_1000864,http://purl.obolibrary.org/obo/MONDO_0006698,cholecystolithiasis
+EFO_1000868,http://purl.obolibrary.org/obo/MONDO_0006702,chronic inflammatory demyelinating polyradiculoneuropathy
+EFO_1000877,http://purl.obolibrary.org/obo/MONDO_0006710,complex partial epilepsy
+EFO_1000879,http://purl.obolibrary.org/obo/MONDO_0006712,corneal edema
+EFO_1000880,http://purl.obolibrary.org/obo/MONDO_0006713,corneal neovascularization
+EFO_1000881,http://purl.obolibrary.org/obo/MONDO_0006714,coronary aneurysm
+EFO_1000883,http://purl.obolibrary.org/obo/MONDO_0006716,coronary thrombosis
+EFO_1000885,http://purl.obolibrary.org/obo/MONDO_0006717,cutaneous fibrous histiocytoma
+EFO_1000888,http://purl.obolibrary.org/obo/MONDO_0009761,cystic hygroma
+EFO_1000892,http://purl.obolibrary.org/obo/MONDO_0006722,dental fluorosis
+EFO_1000893,http://purl.obolibrary.org/obo/MONDO_0006723,denture stomatitis
+EFO_1000895,http://purl.obolibrary.org/obo/MONDO_0019373,desmoplastic small round cell tumor
+EFO_1000897,http://purl.obolibrary.org/obo/MONDO_0012819,diabetic ketoacidosis
+EFO_1000898,http://purl.obolibrary.org/obo/MONDO_0006726,diaphragmatic eventration
+EFO_1000899,http://purl.obolibrary.org/obo/MONDO_0006727,diastolic heart failure
+EFO_1000904,http://purl.obolibrary.org/obo/MONDO_0006732,drug-induced dyskinesia
+EFO_1000906,http://purl.obolibrary.org/obo/MONDO_0006733,dry eye syndrome
+EFO_1000907,http://purl.obolibrary.org/obo/MONDO_0006734,benign duodenal neoplasm
+EFO_1000911,http://purl.obolibrary.org/obo/MONDO_0006737,dystocia
+EFO_1000919,http://purl.obolibrary.org/obo/MONDO_0006745,endometrioid stromal sarcoma
+EFO_1000926,http://purl.obolibrary.org/obo/MONDO_0018153,Erdheim-Chester disease
+EFO_1000931,http://purl.obolibrary.org/obo/MONDO_0006755,euthyroid sick syndrome
+EFO_1000935,http://purl.obolibrary.org/obo/MONDO_0006758,female genital tuberculosis
+EFO_1000937,http://purl.obolibrary.org/obo/MONDO_0006760,fetal erythroblastosis
+EFO_1000938,http://purl.obolibrary.org/obo/MONDO_0006761,fibromuscular dysplasia
+EFO_1000941,http://purl.obolibrary.org/obo/MONDO_0006763,frozen shoulder
+EFO_1000945,http://purl.obolibrary.org/obo/MONDO_0006767,gastric antral vascular ectasia
+EFO_1000946,http://purl.obolibrary.org/obo/MONDO_0007652,gastric mucosal hypertrophy
+EFO_1000948,http://purl.obolibrary.org/obo/MONDO_0006769,gastroparesis
+EFO_1000949,http://purl.obolibrary.org/obo/MONDO_0009264,gastroschisis
+EFO_1000950,http://purl.obolibrary.org/obo/MONDO_0006770,giant cell reparative granuloma
+EFO_1000954,http://purl.obolibrary.org/obo/MONDO_0006774,habitual spontaneous abortion
+EFO_1000956,http://purl.obolibrary.org/obo/MONDO_0018935,hairy cell leukemia
+EFO_1000958,http://purl.obolibrary.org/obo/MONDO_0006778,halo nevus
+EFO_1000961,http://purl.obolibrary.org/obo/MONDO_0006781,Helicobacter pylori infectious disease
+EFO_1000966,http://purl.obolibrary.org/obo/MONDO_0006786,hepatic vein thrombosis
+EFO_1000971,http://purl.obolibrary.org/obo/MONDO_0006791,hyperemesis gravidarum
+EFO_1000975,http://purl.obolibrary.org/obo/MONDO_0006795,hypersplenism
+EFO_1000976,http://purl.obolibrary.org/obo/MONDO_0006796,hypertensive encephalopathy
+EFO_1000977,http://purl.obolibrary.org/obo/MONDO_0006797,hypertensive retinopathy
+EFO_1000982,http://purl.obolibrary.org/obo/MONDO_0006802,inappropriate ADH syndrome
+EFO_1000984,http://purl.obolibrary.org/obo/MONDO_0006804,inflammatory breast carcinoma
+EFO_1000985,http://purl.obolibrary.org/obo/MONDO_0006805,intermediate coronary syndrome
+EFO_1000991,http://purl.obolibrary.org/obo/MONDO_0006809,intracranial embolism
+EFO_1000994,http://purl.obolibrary.org/obo/MONDO_0006812,intracranial vasospasm
+EFO_1000995,http://purl.obolibrary.org/obo/MONDO_0006813,intradermal nevus
+EFO_1000997,http://purl.obolibrary.org/obo/MONDO_0006814,iritis
+EFO_1001006,http://purl.obolibrary.org/obo/MONDO_0006823,Klinefelter syndrome
+EFO_1001009,http://purl.obolibrary.org/obo/MONDO_0006826,kwashiorkor
+EFO_1001013,http://purl.obolibrary.org/obo/MONDO_0006828,nasal cavity and paranasal sinus lethal midline granuloma
+EFO_1001014,http://purl.obolibrary.org/obo/MONDO_0006829,leukemoid reaction
+EFO_1001019,http://purl.obolibrary.org/obo/MONDO_0006834,lip cancer
+EFO_1001020,http://purl.obolibrary.org/obo/MONDO_0006835,lipoid nephrosis
+EFO_1001021,http://purl.obolibrary.org/obo/MONDO_0006836,Listeria meningitis
+EFO_1001022,http://purl.obolibrary.org/obo/MONDO_0006837,low tension glaucoma
+EFO_1001027,http://purl.obolibrary.org/obo/MONDO_0006842,lymphangiomyoma
+EFO_1001028,http://purl.obolibrary.org/obo/MONDO_0006843,macular holes
+EFO_1001029,http://purl.obolibrary.org/obo/MONDO_0006844,magnesium deficiency
+EFO_1001034,http://purl.obolibrary.org/obo/MONDO_0006849,mastitis
+EFO_1001036,http://purl.obolibrary.org/obo/MONDO_0007955,Meckel diverticulum
+EFO_1001037,http://purl.obolibrary.org/obo/MONDO_0006851,meconium aspiration syndrome
+EFO_1001039,http://purl.obolibrary.org/obo/MONDO_0007969,Melkersson-Rosenthal syndrome
+EFO_1001040,http://purl.obolibrary.org/obo/MONDO_0018059,meningococcal meningitis
+EFO_1001041,http://purl.obolibrary.org/obo/MONDO_0006853,mesenchymal chondrosarcoma
+EFO_1001042,http://purl.obolibrary.org/obo/MONDO_0006854,mesenchymoma
+EFO_1001045,http://purl.obolibrary.org/obo/MONDO_0006857,middle cerebral artery infarction
+EFO_1001048,http://purl.obolibrary.org/obo/MONDO_0006859,mucinous cystadenoma
+EFO_1001051,http://purl.obolibrary.org/obo/MONDO_0009691,mycosis fungoides
+EFO_1001054,http://purl.obolibrary.org/obo/MONDO_0006862,myofascial pain syndrome
+EFO_1001055,http://purl.obolibrary.org/obo/MONDO_0009718,myxedema
+EFO_1001056,http://purl.obolibrary.org/obo/MONDO_0006863,myxosarcoma
+EFO_1001060,http://purl.obolibrary.org/obo/MONDO_0019783,neovascular glaucoma
+EFO_1001065,http://purl.obolibrary.org/obo/MONDO_0009366,normal pressure hydrocephalus
+EFO_1001068,http://purl.obolibrary.org/obo/MONDO_0006874,obstructive jaundice
+EFO_1001069,http://purl.obolibrary.org/obo/MONDO_0006875,ocular hypertension
+EFO_1001078,http://purl.obolibrary.org/obo/MONDO_0006882,orchitis
+EFO_1001079,http://purl.obolibrary.org/obo/MONDO_0003424,oncocytic adenoma
+EFO_1001084,http://purl.obolibrary.org/obo/MONDO_0006887,parametritis
+EFO_1001088,http://purl.obolibrary.org/obo/MONDO_0011644,pars planitis
+EFO_1001092,http://purl.obolibrary.org/obo/MONDO_0006894,patellofemoral pain syndrome
+EFO_1001093,http://purl.obolibrary.org/obo/MONDO_0008214,Pelger-Huet anomaly
+EFO_1001095,http://purl.obolibrary.org/obo/MONDO_0006896,peptic esophagitis
+EFO_1001096,http://purl.obolibrary.org/obo/MONDO_0006897,periapical granuloma
+EFO_1001097,http://purl.obolibrary.org/obo/MONDO_0006898,periarthritis
+EFO_1001098,http://purl.obolibrary.org/obo/MONDO_0006899,pericoronitis
+EFO_1001101,http://purl.obolibrary.org/obo/MONDO_0015742,periventricular leukomalacia
+EFO_1001103,http://purl.obolibrary.org/obo/MONDO_0022430,persistent fetal circulation syndrome
+EFO_1001110,http://purl.obolibrary.org/obo/MONDO_0020528,ACTH-dependent Cushing syndrome
+EFO_1001111,http://purl.obolibrary.org/obo/MONDO_0020552,placental site trophoblastic tumor
+EFO_1001112,http://purl.obolibrary.org/obo/MONDO_0008495,platelet storage pool deficiency
+EFO_1001113,http://purl.obolibrary.org/obo/MONDO_0006912,pneumatosis cystoides intestinalis
+EFO_1001114,http://purl.obolibrary.org/obo/MONDO_0006913,pneumococcal meningitis
+EFO_1001115,http://purl.obolibrary.org/obo/MONDO_0017364,POEMS syndrome
+EFO_1001120,http://purl.obolibrary.org/obo/MONDO_0006919,potassium deficiency
+EFO_1001121,http://purl.obolibrary.org/obo/MONDO_0006920,prediabetes syndrome
+EFO_1001132,http://purl.obolibrary.org/obo/MONDO_0009468,pseudotumor cerebri
+EFO_1001139,http://purl.obolibrary.org/obo/MONDO_0006937,pulpitis
+EFO_1001145,http://purl.obolibrary.org/obo/MONDO_0008364,Raynaud disease
+EFO_1001147,http://purl.obolibrary.org/obo/MONDO_0011441,complex regional pain syndrome type 1
+EFO_1001148,http://purl.obolibrary.org/obo/MONDO_0019125,relapsing polychondritis
+EFO_1001150,http://purl.obolibrary.org/obo/MONDO_0006945,renal artery obstruction
+EFO_1001152,http://purl.obolibrary.org/obo/MONDO_0006946,renal osteodystrophy
+EFO_1001153,http://purl.obolibrary.org/obo/MONDO_0006947,renovascular hypertension
+EFO_1001154,http://purl.obolibrary.org/obo/MONDO_0006948,retinal artery occlusion
+EFO_1001156,http://purl.obolibrary.org/obo/MONDO_0006950,retinal vasculitis
+EFO_1001157,http://purl.obolibrary.org/obo/MONDO_0006951,retinal vein occlusion
+EFO_1001158,http://purl.obolibrary.org/obo/MONDO_0006952,retinopathy of prematurity
+EFO_1001164,http://purl.obolibrary.org/obo/MONDO_0019266,SAPHO syndrome
+EFO_1001165,http://purl.obolibrary.org/obo/MONDO_0018304,Schnitzler syndrome
+EFO_1001168,http://purl.obolibrary.org/obo/MONDO_0006961,scrapie
+EFO_1001169,http://purl.obolibrary.org/obo/MONDO_0009412,scurvy
+EFO_1001178,http://purl.obolibrary.org/obo/MONDO_0006968,shoulder impingement syndrome
+EFO_1001179,http://purl.obolibrary.org/obo/MONDO_0006969,sialadenitis
+EFO_1001186,http://purl.obolibrary.org/obo/MONDO_0008436,Sneddon syndrome
+EFO_1001187,http://purl.obolibrary.org/obo/MONDO_0006976,somatostatinoma
+EFO_1001190,http://purl.obolibrary.org/obo/MONDO_0006978,splenic infarction
+EFO_1001192,http://purl.obolibrary.org/obo/MONDO_0006980,struma ovarii
+EFO_1001194,http://purl.obolibrary.org/obo/MONDO_0006982,subacute thyroiditis
+EFO_1001202,http://purl.obolibrary.org/obo/MONDO_0006989,suppurative periapical periodontitis
+EFO_1001205,http://purl.obolibrary.org/obo/MONDO_0019198,sympathetic ophthalmia
+EFO_1001207,http://purl.obolibrary.org/obo/MONDO_0006993,systolic heart failure
+EFO_1001209,http://purl.obolibrary.org/obo/MONDO_0008538,temporal arteritis
+EFO_1001211,http://purl.obolibrary.org/obo/MONDO_0008889,thromboangiitis obliterans
+EFO_1001219,http://purl.obolibrary.org/obo/MONDO_0008599,trigeminal neuralgia
+EFO_1001221,http://purl.obolibrary.org/obo/MONDO_0019805,twin to twin transfusion syndrome
+EFO_1001223,http://purl.obolibrary.org/obo/MONDO_0007005,ulcerative proctosigmoiditis
+EFO_1001226,http://purl.obolibrary.org/obo/MONDO_0007008,uremia
+EFO_1001227,http://purl.obolibrary.org/obo/MONDO_0008628,ureterocele
+EFO_1001228,http://purl.obolibrary.org/obo/MONDO_0007009,ureterolithiasis
+EFO_1001229,http://purl.obolibrary.org/obo/MONDO_0019316,maculopapular cutaneous mastocytosis
+EFO_1001233,http://purl.obolibrary.org/obo/MONDO_0007012,variant Creutzfeldt-Jakob disease
+EFO_1001235,http://purl.obolibrary.org/obo/MONDO_0007014,vibrio infectious disease
+EFO_1001236,http://purl.obolibrary.org/obo/MONDO_0007015,viral meningitis
+EFO_1001237,http://purl.obolibrary.org/obo/MONDO_0007016,vitamin A deficiency
+EFO_1001242,http://purl.obolibrary.org/obo/MONDO_0010198,Wernicke-Korsakoff syndrome
+EFO_1001249,http://purl.obolibrary.org/obo/MONDO_0007027,metabolic dysfunction-associated steatohepatitis
+EFO_1001250,http://purl.obolibrary.org/obo/MONDO_0007028,rotator cuff syndrome
+EFO_1001252,http://purl.obolibrary.org/obo/MONDO_0003834,gastric cardia carcinoma
+EFO_1001254,http://purl.obolibrary.org/obo/MONDO_0013098,noise induced hearing loss
+EFO_1001284,http://purl.obolibrary.org/obo/MONDO_0001956,capillary leak syndrome
+EFO_1001293,http://purl.obolibrary.org/obo/MONDO_0000703,collagenous colitis
+EFO_1001294,http://purl.obolibrary.org/obo/MONDO_0000704,lymphocytic colitis
+EFO_1001300,http://purl.obolibrary.org/obo/MONDO_0015264,cryptogenic organizing pneumonia
+EFO_1001302,http://purl.obolibrary.org/obo/MONDO_0000878,cytomegalovirus retinitis
+EFO_1001307,http://purl.obolibrary.org/obo/MONDO_0001979,dumping syndrome
+EFO_1001309,http://purl.obolibrary.org/obo/MONDO_0017572,tick-borne encephalitis
+EFO_1001312,http://purl.obolibrary.org/obo/MONDO_0000918,endometritis
+EFO_1001318,http://purl.obolibrary.org/obo/MONDO_0020920,escherichia coli infection
+EFO_1001324,http://purl.obolibrary.org/obo/MONDO_0004668,fascioliasis
+EFO_1001330,http://purl.obolibrary.org/obo/MONDO_0001998,Foster-Kennedy syndrome
+EFO_1001331,http://purl.obolibrary.org/obo/MONDO_0001416,female reproductive organ cancer
+EFO_1001333,http://purl.obolibrary.org/obo/MONDO_0010281,Danon disease
+EFO_1001341,http://purl.obolibrary.org/obo/MONDO_0019464,heavy chain disease
+EFO_1001345,http://purl.obolibrary.org/obo/MONDO_0001505,alcoholic hepatitis
+EFO_1001346,http://purl.obolibrary.org/obo/MONDO_0004694,hepatopulmonary syndrome
+EFO_1001351,http://purl.obolibrary.org/obo/MONDO_0004471,bacterial arthritis
+EFO_1001354,http://purl.obolibrary.org/obo/MONDO_0007863,Kleine-Levin syndrome
+EFO_1001361,http://purl.obolibrary.org/obo/MONDO_0019562,localized scleroderma
+EFO_1001362,http://purl.obolibrary.org/obo/MONDO_0000744,lung abscess
+EFO_1001378,http://purl.obolibrary.org/obo/MONDO_0001935,neurogenic arthropathy
+EFO_1001379,http://purl.obolibrary.org/obo/MONDO_0019790,neuroleptic malignant syndrome
+EFO_1001382,http://purl.obolibrary.org/obo/MONDO_0009763,obesity-hypoventilation syndrome
+EFO_1001383,http://purl.obolibrary.org/obo/MONDO_0015247,opsoclonus-myoclonus syndrome
+EFO_1001395,http://purl.obolibrary.org/obo/MONDO_0004625,phlebitis
+EFO_1001402,http://purl.obolibrary.org/obo/MONDO_0001945,postencephalitic Parkinson disease
+EFO_1001409,http://purl.obolibrary.org/obo/MONDO_0019168,pyomyositis
+EFO_1001413,http://purl.obolibrary.org/obo/MONDO_0001577,respiratory syncytial virus infectious disease
+EFO_1001417,http://purl.obolibrary.org/obo/MONDO_0024332,perennial allergic rhinitis
+EFO_1001444,http://purl.obolibrary.org/obo/MONDO_0018077,tularemia
+EFO_1001450,http://purl.obolibrary.org/obo/MONDO_0008685,Wolff-Parkinson-White syndrome
+EFO_1001451,http://purl.obolibrary.org/obo/MONDO_0010730,"combined immunodeficiency, X-linked"
+EFO_1001452,http://purl.obolibrary.org/obo/MONDO_0007921,yellow nail syndrome
+EFO_1001465,http://purl.obolibrary.org/obo/MONDO_0016681,gliosarcoma
+EFO_1001485,http://purl.obolibrary.org/obo/MONDO_0019933,acromegaly
+EFO_1001486,http://purl.obolibrary.org/obo/MONDO_0005388,primary biliary cholangitis
+EFO_1001501,http://purl.obolibrary.org/obo/MONDO_0013878,"pulmonary fibrosis and/or bone marrow failure, Telomere-related, 1"
+EFO_1001506,http://purl.obolibrary.org/obo/MONDO_0001868,primary angle-closure glaucoma
+EFO_1001511,http://purl.obolibrary.org/obo/MONDO_0015967,monogenic diabetes
+EFO_1001517,http://purl.obolibrary.org/obo/MONDO_0000494,renal fibrosis
+EFO_1001754,http://purl.obolibrary.org/obo/MONDO_0004846,placental abruption
+EFO_1001760,http://purl.obolibrary.org/obo/MONDO_0018815,aneurysmal bone cyst
+EFO_1001767,http://purl.obolibrary.org/obo/MONDO_0021228,brainstem neoplasm
+EFO_1001806,http://purl.obolibrary.org/obo/MONDO_0015545,macrophage activation syndrome
+EFO_1001809,http://purl.obolibrary.org/obo/MONDO_0016370,Marchiafava-Bignami disease
+EFO_1001818,http://purl.obolibrary.org/obo/MONDO_0018166,oral submucous fibrosis
+EFO_1001830,http://purl.obolibrary.org/obo/MONDO_0020512,precursor T-cell acute lymphoblastic leukemia
+EFO_1001831,http://purl.obolibrary.org/obo/MONDO_0043959,pseudolymphoma
+EFO_1001834,http://purl.obolibrary.org/obo/MONDO_0000266,pulmonary aspergilloma
+EFO_1001838,http://purl.obolibrary.org/obo/MONDO_0019105,renal nutcracker syndrome
+EFO_1001857,http://purl.obolibrary.org/obo/MONDO_0017991,Takayasu arteritis
+EFO_1001892,http://purl.obolibrary.org/obo/MONDO_0001942,generalized anxiety disorder
+EFO_1001916,http://purl.obolibrary.org/obo/MONDO_0001098,separation anxiety disorder
+EFO_1001917,http://purl.obolibrary.org/obo/MONDO_0001247,social phobia
+EFO_1001929,http://purl.obolibrary.org/obo/MONDO_0001341,selective IgA deficiency disease
+EFO_1001935,http://purl.obolibrary.org/obo/MONDO_0000814,B-cell adult acute lymphocytic leukemia
+EFO_1001936,http://purl.obolibrary.org/obo/MONDO_0003539,T-cell adult acute lymphocytic leukemia
+EFO_1001939,http://purl.obolibrary.org/obo/MONDO_0004405,Barrett adenocarcinoma
+EFO_1001942,http://purl.obolibrary.org/obo/MONDO_0002806,bronchogenic carcinoma
+EFO_1001947,http://purl.obolibrary.org/obo/MONDO_0000871,T-cell childhood acute lymphocytic leukemia
+EFO_1001952,http://purl.obolibrary.org/obo/MONDO_0003556,endometrial adenosquamous carcinoma
+EFO_1001959,http://purl.obolibrary.org/obo/MONDO_0003345,hilar cholangiocarcinoma
+EFO_1001960,http://purl.obolibrary.org/obo/MONDO_0044638,hypopharynx squamous cell carcinoma
+EFO_1001963,http://purl.obolibrary.org/obo/MONDO_0002701,ovarian mucinous cystadenocarcinoma
+EFO_1001970,http://purl.obolibrary.org/obo/MONDO_0001825,squamous papilloma
+EFO_1001974,http://purl.obolibrary.org/obo/MONDO_0016262,leiomyosarcoma of the corpus uteri
+EFO_1001977,http://purl.obolibrary.org/obo/MONDO_0009927,3MC syndrome 2
+EFO_1001978,http://purl.obolibrary.org/obo/MONDO_0009770,3MC syndrome 1
+EFO_1001979,http://purl.obolibrary.org/obo/MONDO_0008720,congenital isolated adrenocorticotropic hormone deficiency
+EFO_1001982,http://purl.obolibrary.org/obo/MONDO_0019344,antisynthetase syndrome
+EFO_1001983,http://purl.obolibrary.org/obo/MONDO_0014726,Charcot-Marie-Tooth disease axonal type 2X
+EFO_1001987,http://purl.obolibrary.org/obo/MONDO_0018654,idiopathic dropped head syndrome
+EFO_1001989,http://purl.obolibrary.org/obo/MONDO_0011224,monomelic amyotrophy
+EFO_1001992,http://purl.obolibrary.org/obo/MONDO_0008408,"scapuloperoneal spinal muscular atrophy, autosomal dominant"
+EFO_1001999,http://purl.obolibrary.org/obo/MONDO_0019434,systemic-onset juvenile idiopathic arthritis
+EFO_1002000,http://purl.obolibrary.org/obo/MONDO_0019018,Tako-tsubo cardiomyopathy
+EFO_1002008,http://purl.obolibrary.org/obo/MONDO_0020560,atypical teratoid rhabdoid tumor
+EFO_1002014,http://purl.obolibrary.org/obo/MONDO_0002444,melancholia

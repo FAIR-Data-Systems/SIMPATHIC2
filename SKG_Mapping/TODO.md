@@ -39,6 +39,9 @@ evidence together), keep with species made visible, or drop?
 dropping non-human genes and going back to HGNC symbols. Non-human genes stay for now; all gene nodes
 carry `simp:in-taxon` (verified live: 136 non-human, all Biovista).
 
+**✅ Resolved 2026-12-03 (partners' decision):** keep the non-human genes, since they can give useful
+context to the GNNs analysing the graph. So gene labels stay as UniProt protein names (no HGNC switch).
+
 ## 1b. CLEAN UP THE TWO "DUMMY" GRAPHS IN VIRTUOSO (found 2026-11-18)
 
 - `<http://temp/dummy-graph>` (6.77M triples): a one-off load of an old GraphDB export, inferred
@@ -139,6 +142,14 @@ Possible follow-ups (not started):
   DOID and OTAR. Option: build them a suggestion table from Open Targets' disease cross-references
   (cross-checked against MONDO's xrefs), but only once we know **which Open Targets release** they
   used; unknown as of 2026-11-18.
+  **✅ Done 2026-12-03 (EFO):** mapped via MONDO's own `equivalentTo` EFO xrefs, which is
+  release-independent. Spot check: the EFO terms are obsolete in EFO itself, and EFO's "replaced by"
+  equals our MONDO in 20/20 checked. 914 of 1,391 EFO IDs mapped; 19,865 new Radboud graphs
+  (19,407 Disease-Gene + 458 Drug-Disease) loaded additively by Mark and verified (Radboud 48,471 →
+  68,336 graphs; +745 disease nodes). Code is in a dated section of `radboud/map_diseases-mondo.ipynb`;
+  outputs `radboud/maps/diseases-efo-mondo-xref.map`, `…-report.tsv` (477 unmapped IDs, ~7k rows, with
+  reasons) and `radboud/graph/2026-12-efo-recovery/`. Still open: Orphanet 1,308, OBI 333, OTAR 82, NCIT 1
+  rows, and the 477 EFO IDs.
 
 ## 3. SYNONYM REL TYPES — strip `__INFER__` / `__SPEC__` suffixes
 
